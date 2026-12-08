@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Materiales 2027 de Enseñanza Aprendizaje para secundaria de la I.E. José Carlos Mariátegui.">
+    <title>EA. Enseñanza Aprendizaje - I.E. José Carlos Mariátegui</title>
+    <link rel="icon" type="image/png" href="../../img/logo.png">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="ea.css">
+    <script src="catalogo.js" defer></script>
+    <script src="ea.js" defer></script>
+</head>
+<body class="ea-page">
+    <a class="ea-skip" href="#catalogo">Saltar al catálogo</a>
+    <header class="learning-header">
+        <div class="learning-shell header-inner">
+            <a class="brand" href="../../index.html" aria-label="Volver a la plataforma institucional">
+                <img src="../../img/logo.png" alt="">
+                <span>
+                    <strong>I.E. José Carlos Mariátegui</strong>
+                    <small>Socchabamba - Ayabaca</small>
+                </span>
+            </a>
+            <a class="back-link" href="../index.html">Volver a Aprendizaje</a>
+        </div>
+    </header>
+
+    <main id="catalogo" class="learning-main learning-shell" tabindex="-1">
+        <section class="learning-intro" aria-labelledby="ea-title">
+            <p class="eyebrow">MATERIALES · SECUNDARIA 2027</p>
+            <h1 id="ea-title">EA. Enseñanza Aprendizaje</h1>
+            <p>Revisa la cobertura de materiales por área o elige el área, el grado y la competencia para consultar sus actividades.</p>
+        </section>
+
+        <div id="ea-filtros" class="ea-panel" hidden>
+            <div class="ea-filters">
+                <label for="ea-area">Área
+                    <select id="ea-area">
+                        <option value="">Selecciona un área</option>
+                    </select>
+                </label>
+                <label for="ea-grado">Grado
+                    <select id="ea-grado" disabled>
+                        <option value="">Selecciona un grado</option>
+                        <option value="1">1.º de secundaria</option>
+                        <option value="2">2.º de secundaria</option>
+                        <option value="3">3.º de secundaria</option>
+                        <option value="4">4.º de secundaria</option>
+                        <option value="5">5.º de secundaria</option>
+                    </select>
+                </label>
+                <div id="ea-competencias"></div>
+            </div>
+            <p id="ea-resumen" class="ea-summary"></p>
+        </div>
+
+        <section class="ea-results" aria-labelledby="ea-resultados-titulo">
+            <h2 id="ea-resultados-titulo">Actividades</h2>
+            <p id="ea-estado" role="status" aria-atomic="true">Cargando catálogo…</p>
+            <div id="ea-resultados"></div>
+        </section>
+        <noscript><p>Activa JavaScript para consultar las actividades por grado y competencia.</p></noscript>
+    </main>
+
+    <footer class="learning-footer learning-shell">
+        <span>I.E. José Carlos Mariátegui</span>
+        <span><a href="../index.html">Volver a Aprendizaje</a></span>
+    </footer>
+</body>
+</html>

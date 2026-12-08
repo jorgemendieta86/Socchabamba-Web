@@ -12,3 +12,7 @@ img/violencia/*.jpg
 
 # Original portada image; the optimized WebP version is tracked.
 img/Portada/PORTADA.png
+
+# Python bytecode
+__pycache__/
+*.pyc

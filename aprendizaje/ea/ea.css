@@ -1,0 +1,131 @@
+.ea-page [hidden] { display: none !important; }
+.ea-page .learning-intro { max-width: 850px; }
+.ea-page .learning-intro h1 { max-width: none; }
+.ea-page a:focus-visible, .ea-page select:focus-visible {
+    outline: 3px solid #135b75;
+    outline-offset: 4px;
+}
+.ea-skip {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 1;
+    padding: .6rem 1rem;
+    transform: translateY(-150%);
+    background: var(--paper);
+}
+.ea-skip:focus { transform: translateY(0); }
+.ea-panel, .ea-activity {
+    padding: clamp(1rem, 3vw, 1.6rem);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    background: var(--paper);
+}
+.ea-panel { box-shadow: var(--shadow); }
+.ea-filters {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, .65fr) minmax(0, 1.45fr);
+    gap: 1rem;
+}
+.ea-filters label { display: block; min-width: 0; font-weight: 800; }
+.ea-filters select {
+    display: block;
+    width: 100%;
+    min-height: 46px;
+    margin-top: .35rem;
+    padding: .55rem .65rem;
+    border: 1px solid #7894a0;
+    border-radius: 9px;
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+    font-weight: 400;
+}
+.ea-filters select:disabled { background: var(--mist); color: #526772; }
+.ea-summary, #ea-estado, .ea-note { color: var(--muted); }
+.ea-summary { margin: 1rem 0 0; }
+.ea-results { margin-top: 2rem; }
+.ea-results h2 { margin: 0 0 .35rem; }
+#ea-estado { margin: 0 0 1rem; }
+.ea-activity + .ea-activity { margin-top: .85rem; }
+.ea-activity-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem .8rem; }
+.ea-activity h3 { margin: 0; font-size: 1.2rem; line-height: 1.3; }
+.ea-activity p { margin: .5rem 0 0; }
+.ea-status {
+    padding: .15rem .65rem;
+    border-radius: 999px;
+    background: #eaf4f7;
+    color: var(--ink);
+    font-size: .875rem;
+    font-weight: 800;
+}
+.ea-status-borrador { background: #fff0c7; color: #573c00; }
+.ea-status-lista { background: #e2f4e9; color: #174b35; }
+.ea-resource-list { margin: .75rem 0 0; padding-left: 1.3rem; }
+.ea-resource-list li { margin: .25rem 0; }
+.ea-resource-list a { display: inline-block; padding: .2rem .25rem; color: #0b6176; }
+.ea-curriculo { margin: 0 0 1rem; color: var(--muted); }
+.ea-curriculo p { margin: .3rem 0; }
+.ea-available {
+    margin: 0 0 1rem;
+    padding: .8rem 1rem;
+    border-left: 4px solid var(--teal);
+    border-radius: 10px;
+    background: var(--paper);
+}
+.ea-available p { margin: 0; font-weight: 800; }
+.ea-available ul { margin: .25rem 0 0; padding-left: 1.2rem; }
+.ea-available a { display: inline-block; padding-block: .2rem; color: #0b6176; }
+.ea-available .ea-note { margin: .5rem 0 0; font-weight: 400; }
+.ea-available .ea-competence-list { margin: .4rem 0 0; padding: 0; list-style: none; display: grid; gap: .25rem; }
+.ea-competence-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .35rem .7rem;
+    padding: .35rem 0;
+    border-bottom: 1px solid var(--line);
+}
+.ea-competence-row:last-child { border-bottom: 0; }
+.ea-competence-row a { padding: 0; }
+.ea-badge {
+    padding: .1rem .55rem;
+    border-radius: 999px;
+    background: #eaf4f7;
+    color: var(--ink);
+    font-size: .8rem;
+    font-weight: 800;
+}
+.ea-badge-completa { background: #e2f4e9; color: #174b35; }
+.ea-badge-parcial { background: #fff0c7; color: #573c00; }
+.ea-badge-vacia { background: #f3e6e6; color: #6b2b2b; }
+.ea-coverage {
+    margin: 0 0 1rem;
+    padding: clamp(1rem, 3vw, 1.4rem);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--paper);
+}
+.ea-coverage h2 { margin: 0 0 .4rem; font-size: 1.15rem; }
+.ea-coverage > p { margin: 0 0 .8rem; color: var(--muted); }
+.ea-coverage-list { margin: 0; padding: 0; list-style: none; display: grid; gap: .6rem; }
+.ea-coverage-head {
+    display: flex;
+    justify-content: space-between;
+    gap: .75rem;
+    font-size: .9rem;
+    font-weight: 700;
+}
+.ea-progress {
+    height: 8px;
+    margin-top: .25rem;
+    border-radius: 999px;
+    background: var(--mist);
+    overflow: hidden;
+}
+.ea-progress-fill { display: block; height: 100%; background: var(--teal); border-radius: inherit; }
+
+@media (max-width: 700px) {
+    .ea-filters { grid-template-columns: minmax(0, 1fr); }
+}
