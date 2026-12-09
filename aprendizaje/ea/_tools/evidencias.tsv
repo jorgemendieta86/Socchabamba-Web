@@ -1,0 +1,651 @@
+id	producto	contenido
+mat-cantidad-1-01	Entrega una hoja con la cuenta de la compra	Anota las masas, el costo de cada producto, el total y la comprobación del vuelto.
+mat-cantidad-1-02	Entrega un registro de caja	Anota el saldo inicial, las entradas y salidas con signo y el saldo final comprobado.
+mat-cantidad-1-03	Entrega la receta ajustada por escrito	Muestra las fracciones de partida, la operación usada y las cantidades finales con su unidad.
+mat-cantidad-1-04	Entrega una recta numérica con las temperaturas marcadas	Rotula los valores en °C y calcula la distancia o el cambio entre las temperaturas solicitadas.
+mat-cantidad-1-05	Entrega una tabla comparativa de las bolsas	Convierte las cantidades a una misma unidad, ordena las masas y calcula la diferencia.
+mat-cantidad-2-01	Entrega una hoja de cálculo de precios a mano o digital	Escribe el precio inicial, el resultado tras cada descuento y el ahorro efectivo respecto al precio inicial.
+mat-cantidad-2-02	Entrega una tabla de reparto de materiales	Muestra las equivalencias usadas, lo que recibe cada grupo y cómo comprobaste el total.
+mat-cantidad-2-03	Entrega una comparación escrita de las dos presentaciones	Calcula el precio en soles por la misma unidad de masa o volumen y justifica la elección.
+mat-cantidad-2-04	Entrega una propuesta de compra de meriendas	Detalla cantidades y costos, aplica el porcentaje pedido y comprueba cuánto queda del presupuesto.
+mat-cantidad-2-05	Entrega un cuadro de mediciones comparadas	Incluye las mediciones con sus unidades, la operación para compararlas y una explicación de la diferencia.
+mat-cantidad-3-01	Entrega un cuadro comparativo de las ofertas	Calcula los dos montos con las condiciones del problema, recomienda una opción e indica cuándo cambiaría tu elección.
+mat-cantidad-3-02	Entrega una hoja de equivalencias de tasas	Expresa las tasas en el mismo periodo, muestra la conversión y explica su efecto en el monto del fondo.
+mat-cantidad-3-03	Entrega un plan de distribución de raciones	Anota la razón aplicada, las cantidades que corresponden y la comprobación de las restricciones del reparto.
+mat-cantidad-3-04	Entrega una tabla de las cantidades en notación científica	Registra coeficiente, exponente y unidad, y justifica cómo ordenaste las cantidades.
+mat-cantidad-3-05	Entrega una demostración escrita de la equivalencia	Plantea la igualdad para el decimal periódico, elimina el periodo y comprueba la fracción resultante.
+mat-cantidad-4-01	Entrega una comparación de las dos formas de ahorro	Anota montos acumulados por periodo, explica cómo se obtienen y sustenta cuál alcanza mejor la meta.
+mat-cantidad-4-02	Entrega un registro de las medidas de madera	Compara cada medida con su aproximación, calcula el error y explica su efecto en el corte.
+mat-cantidad-4-03	Entrega una tabla de los dos tramos y el cálculo de la velocidad media	Anota distancia, tiempo y unidades por tramo, y divide la distancia total entre el tiempo total.
+mat-cantidad-4-04	Entrega una tabla de acumulación por mes	Indica la tasa mensual, el monto de cada periodo y la operación con la que verificaste el monto final.
+mat-cantidad-4-05	Entrega una ficha de decisión para el corte	Muestra la raíz calculada, la aproximación elegida y la comparación del error con la tolerancia.
+mat-cantidad-5-01	Entrega una recomendación escrita de préstamo	Compara los costos bajo los escenarios de gastos y señala la condición en la que tu recomendación cambia.
+mat-cantidad-5-02	Entrega un cálculo del costo por participante	Muestra cómo influyen los gastos fijos y variables, y comprueba el caso que queda justo en el límite.
+mat-cantidad-5-03	Entrega una comparación escrita de las magnitudes	Expresa ambas en una unidad común y en notación científica, y calcula cuántas veces difieren.
+mat-cantidad-5-04	Entrega una revisión del presupuesto	Distingue valores exactos y aproximados, estima un margen de error y explica si cambia la decisión de compra.
+mat-cantidad-5-05	Entrega un informe breve sobre el poder de compra	Compara los valores de ambos periodos, calcula la variación porcentual y explica qué se puede adquirir con cada monto.
+mat-regularidad-1-01	Entrega un dibujo de la cenefa con una tabla de conteo	Señala el motivo que se repite, anota los conteos y usa la regla para dibujar o calcular el siguiente caso.
+mat-regularidad-1-02	Entrega una tabla y un dibujo del patrón de sillas	Registra las filas o etapas, señala cuánto cambia el total y comprueba tu predicción en el dibujo.
+mat-regularidad-1-03	Entrega una hoja con la igualdad y el reparto resuelto	Identifica la incógnita, muestra cómo la calculaste y comprueba que los grupos reciben la misma cantidad.
+mat-regularidad-1-04	Entrega una tabla de tiempos y distancias	Rotula las unidades, explica la regla de avance y úsala para completar el dato pedido.
+mat-regularidad-1-05	Entrega una cuenta del costo de la compra	Distingue el valor de los paquetes y las unidades sueltas, escribe la expresión y compruébala con una combinación.
+mat-regularidad-2-01	Entrega un esquema de la tribuna y una tabla	Registra el crecimiento por fila, escribe la regla y calcula la cantidad para la fila solicitada.
+mat-regularidad-2-02	Entrega una comparación de tarifas con sus expresiones	Calcula la cantidad de impresiones que iguala los costos y señala qué opción cuesta menos a cada lado.
+mat-regularidad-2-03	Entrega una tabla comparativa de la caminata	Relaciona tiempo y distancia de cada recorrido, calcula sus ritmos y comprueba la conclusión con un dato.
+mat-regularidad-2-04	Entrega un esquema del reparto con una igualdad	Muestra qué representa la incógnita, los pasos de solución y la comprobación al volver al reparto.
+mat-regularidad-2-05	Entrega una tabla de etapas del mosaico	Anota las piezas de cada etapa, explica la regla de crecimiento y úsala para calcular la etapa solicitada.
+mat-regularidad-3-01	Entrega la resolución escrita del sistema de compras	Define ambas incógnitas, resuelve las dos ecuaciones y verifica los precios sustituyéndolos en ambas compras.
+mat-regularidad-3-02	Entrega una tabla o gráfica de la trayectoria	Localiza el vértice, explica qué representan sus coordenadas y señala un límite de la trayectoria simulada.
+mat-regularidad-3-03	Entrega una resolución escrita para el tamaño del cartel	Relaciona el lado con el área, resuelve la ecuación y comprueba la medida que tiene sentido para el cartel.
+mat-regularidad-3-04	Entrega el cálculo de las dos medidas de tela	Plantea las relaciones del caso, muestra la resolución y sustituye las medidas en ambas condiciones.
+mat-regularidad-3-05	Entrega una tabla anotada de los costos	Calcula las diferencias sucesivas, justifica por qué el costo no crece de forma constante y comprueba tu predicción.
+mat-regularidad-4-01	Entrega el diseño del panel con el cálculo de área	Expresa el área en función de un lado, encuentra el máximo y verifica que las dimensiones respeten el borde disponible.
+mat-regularidad-4-02	Entrega un cuadro comparativo de los modelos de difusión	Escribe las dos reglas, compruébalas con los datos y explica desde qué etapa divergen sus predicciones.
+mat-regularidad-4-03	Entrega una gráfica o tabla de la trayectoria del balón	Identifica el vértice, interpreta el tiempo y la altura que representa y contrástalos con un valor cercano.
+mat-regularidad-4-04	Entrega una tabla de la secuencia de reducción	Anota la razón entre términos, escribe la regla y muestra el cálculo con el que obtuviste el pronóstico.
+mat-regularidad-4-05	Entrega dos comprobaciones del cruce de modelos en la misma hoja	Localiza el cruce con una representación y con un cálculo, y explica qué significa la coincidencia.
+mat-regularidad-5-01	Entrega una recomendación de dimensiones o cantidad para el puesto	Escribe la función de costo, justifica la opción óptima con cálculos y verifica las restricciones.
+mat-regularidad-5-02	Entrega una ficha del modelo de asistencia	Indica los valores de entrada válidos, justifica los extremos y muestra un valor que debe excluirse.
+mat-regularidad-5-03	Entrega una tabla de validación del modelo de crecimiento	Distingue los datos de ajuste de los reservados, compara predicciones con observaciones y explica si usarías el modelo.
+mat-regularidad-5-04	Entrega una comparación de dos versiones de la función cuadrática	Identifica el parámetro que cambiaste, conserva los demás y muestra el efecto con una gráfica o una tabla.
+mat-regularidad-5-05	Entrega un contraejemplo escrito a la afirmación	Construye un par de intervalos o casos, calcula sus tasas de cambio y explica por qué contradicen la afirmación.
+mat-forma-1-01	Entrega un croquis del recorrido	Marca inicio, entrada, giros y puntos de referencia, y señala el orden de los tramos.
+mat-forma-1-02	Entrega el dibujo de la cartelera con el cálculo del perímetro	Rotula todos los lados, anota sus unidades y muestra la suma que recorre el borde completo.
+mat-forma-1-03	Entrega el dibujo a escala del mueble	Escribe la escala, rotula dimensiones reales y dibujadas, y muestra la conversión de una medida.
+mat-forma-1-04	Entrega el emblema inventado en la cuadrícula	Traza el eje, marca dos pares de puntos correspondientes y comprueba sus distancias al eje.
+mat-forma-1-05	Entrega el desarrollo plano dibujado o recortado de la caja	Identifica las caras y muestra cuáles se unen al armar la caja.
+mat-forma-2-01	Entrega el plano anotado de la biblioteca y su cálculo	Identifica las regiones útiles y excluidas, calcula sus áreas y escribe el área útil con unidad cuadrada.
+mat-forma-2-02	Entrega un plano con las dos rutas marcadas	Indica la escala, calcula la longitud real de cada ruta y justifica cuál es más corta.
+mat-forma-2-03	Entrega la maqueta o su dibujo acotado con la hoja de cálculo	Identifica los prismas que la forman, señala sus medidas y explica cómo obtuviste el resultado pedido.
+mat-forma-2-04	Entrega una cuadrícula con la figura original y la transformada	Marca puntos correspondientes y explica la regla que se aplicó en el movimiento.
+mat-forma-2-05	Entrega el esquema de los triángulos y el cálculo de la medida	Identifica lados correspondientes, escribe la proporción y comprueba la medida obtenida.
+mat-forma-3-01	Entrega un dibujo de las sombras y el cálculo de altura	Rotula las longitudes, usa la proporción entre los triángulos y señala una condición para que la estimación sea válida.
+mat-forma-3-02	Entrega la planta marcada y la cuenta de baldosas	Divide el plano en figuras, calcula la superficie cubierta y muestra las baldosas usadas y sobrantes.
+mat-forma-3-03	Entrega un esquema de las secciones de la caja	Marca dónde se hace cada corte, dibuja su sección y justifica sus dimensiones con el modelo.
+mat-forma-3-04	Entrega el mapa esquemático original y el reescalado	Anota ambas escalas, calcula dos distancias correspondientes y verifica qué relaciones se conservan.
+mat-forma-3-05	Entrega una cuadrícula con las dos posiciones del símbolo	Escribe coordenadas antes y después y comprueba que el mismo desplazamiento se aplica a cada vértice.
+mat-forma-4-01	Entrega un esquema y el cálculo de la altura inaccesible	Marca distancia, ángulo o medidas auxiliares del modelo, indica la relación usada y revisa la unidad del resultado.
+mat-forma-4-02	Entrega un perfil o triángulo del recorrido	Rotula desnivel y avance horizontal, calcula la pendiente y explica qué representa su valor.
+mat-forma-4-03	Entrega un esquema acotado del recipiente y el cálculo	Distingue radio y altura, calcula el volumen del cono y expresa el resultado con la unidad apropiada.
+mat-forma-4-04	Entrega un dibujo de las dos líneas de visión	Marca los puntos que determinan cada ángulo, muestra los cálculos y sustenta cuál es mayor.
+mat-forma-4-05	Entrega una tabla de verificación de la maqueta	Relaciona las medidas del modelo con las reales, calcula sus razones y localiza la dimensión que rompe la escala.
+mat-forma-5-01	Entrega un plano a escala del nuevo diseño	Acota los pasos y zonas de uso, comprueba las dimensiones exigidas y justifica un cambio que facilite la circulación.
+mat-forma-5-02	Entrega un esquema de los dos puntos y la resolución de la distancia	Identifica la base y las observaciones, desarrolla el cálculo y explica cómo verificaste el resultado.
+mat-forma-5-03	Entrega una ficha comparativa de los envases	Calcula capacidad y superficie con sus unidades, justifica la elección y señala un supuesto del modelo.
+mat-forma-5-04	Entrega un informe con el mapa anotado	Muestra dos verificaciones de distancia, identifica el error de escala y presenta una corrección comprobada.
+mat-forma-5-05	Entrega una ruta trazada sobre un plano de coordenadas	Anota los puntos de paso, comprueba las distancias y los ángulos pedidos, y explica si la ruta cumple.
+mat-datos-1-01	Entrega una tabla de frecuencias y un gráfico de barras	Rotula las categorías de lectura, comprueba el total de respuestas anónimas y señala la preferencia más frecuente.
+mat-datos-1-02	Entrega la tabla de frecuencia del conteo de nubes	Identifica las categorías del registro, verifica el total y escribe qué categoría se observó más.
+mat-datos-1-03	Entrega una tabla con los colores y sus conteos	Señala el color que representa la moda y justifícalo citando su frecuencia.
+mat-datos-1-04	Entrega una lista o tabla de resultados del sorteo	Identifica el evento preguntado y compara los casos favorables con todos los casos posibles.
+mat-datos-1-05	Entrega las respuestas escritas sobre el gráfico de juegos	Respalda cada comparación con la categoría y el valor que leíste en la altura de las barras.
+mat-datos-2-01	Entrega la lista ordenada de tiempos con su mediana	Marca la posición central o las dos posiciones centrales y muestra cómo calculaste la mediana.
+mat-datos-2-02	Entrega una tabla comparativa de los dos conteos	Identifica qué se contó, calcula la diferencia o proporción pertinente y escribe una conclusión sin datos personales.
+mat-datos-2-03	Entrega un esquema de las combinaciones de fichas	Distingue los casos favorables del total y explica cómo calculaste la probabilidad solicitada.
+mat-datos-2-04	Entrega una versión corregida del gráfico y una nota	Rotula el eje con una escala regular y explica qué diferencia exagera o esconde el gráfico original.
+mat-datos-2-05	Entrega un gráfico de los datos de movilidad	Rotula las categorías o los ejes y justifica por qué ese gráfico responde a la comparación solicitada.
+mat-datos-3-01	Entrega una ficha de muestreo de cuadernos	Define la población, indica cómo se elige la muestra y registra lo observado sin identificar a propietarios.
+mat-datos-3-02	Entrega el histograma de las duraciones	Marca los intervalos, registra su frecuencia y explica qué tramo reúne más observaciones.
+mat-datos-3-03	Entrega un diagnóstico escrito de la encuesta de la feria	Identifica a quién deja fuera o qué pregunta induce, explica el sesgo y propone una corrección concreta.
+mat-datos-3-04	Entrega una tabla con el ensayo y el modelo de azar	Calcula la frecuencia relativa y la probabilidad teórica, contrástalas y explica una fuente de diferencia.
+mat-datos-3-05	Entrega una tabla de las dos medidas antes y después del dato extremo	Muestra los cálculos e indica cuál medida cambió más y por qué.
+mat-datos-4-01	Entrega una comparación escrita de las dos rutas	Calcula la mediana y una medida de dispersión de cada ruta y explica cuál tiene tiempos más regulares.
+mat-datos-4-02	Entrega el árbol de resultados del sorteo sin reemplazo	Rotula las ramas con probabilidades actualizadas, marca los caminos favorables y calcula su probabilidad total.
+mat-datos-4-03	Entrega una tabla comparativa de los tiempos de respuesta	Calcula y nombra su medida de dispersión, usa las mismas unidades y justifica cuál conjunto es más variable.
+mat-datos-4-04	Entrega una revisión escrita del muestreo de biblioteca	Indica los horarios representados y los omitidos, delimita la conclusión y propone una forma de ampliar la muestra.
+mat-datos-4-05	Entrega el gráfico de precipitaciones con anotaciones	Identifica periodo y unidades, cita dos valores que apoyen tu lectura y señala qué afirmación no se puede inferir.
+mat-datos-5-01	Entrega un informe de representatividad de la consulta	Define población y muestra, señala a quién podría dejar fuera y explica cómo cambiarías el muestreo.
+mat-datos-5-02	Entrega un cálculo justificado para el control de calidad	Define el evento, describe cómo se extrae la muestra y muestra qué resultados cuentan para la probabilidad.
+mat-datos-5-03	Entrega una comparación de los dos modelos de riesgo	Escribe los supuestos, calcula el riesgo con cada modelo y explica qué condición cambia la decisión.
+mat-datos-5-04	Entrega una auditoría breve del titular de movilidad	Localiza el dato y su denominador, contrasta lo que afirma el titular y escribe una versión respaldada por la tabla.
+mat-datos-5-05	Entrega una recomendación escrita sobre las demoras	Compara centro y dispersión de las distribuciones, justifica tu elección y precisa cuándo podría cambiar.
+com-oral-1-01	Cuenta en voz alta el recorrido y entrega el croquis de quien escuchó	Marca en el croquis el punto que aclaraste en la segunda versión del relato.
+com-oral-1-02	Realiza la entrevista breve en vivo	Formula tus preguntas, pide que amplíen una respuesta y cierra con tu síntesis de lo que escuchaste.
+com-oral-1-03	Presenta dos versiones de tu aviso oral de 30 segundos	Indica qué debe hacer el equipo y señala qué frase aclaraste tras escuchar a un compañero.
+com-oral-1-04	Narra en voz alta la anécdota reconstruida	Incluye el inicio, la dificultad, la respuesta del personaje y el desenlace en orden.
+com-oral-1-05	Da en voz alta las instrucciones del juego y dirige una prueba	Comprueba si tu pareja puede jugar siguiendo los pasos y vuelve a decir una indicación que necesite aclaración.
+com-oral-2-01	Realiza la entrevista simulada y entrega tu registro	Adjunta cinco preguntas, anota las respuestas principales y marca la repregunta que surgió al escuchar.
+com-oral-2-02	Explica en voz alta cómo pedir un libro en préstamo	Ordena cuatro pasos y pide a quien escucha que repita qué haría primero y qué haría al terminar.
+com-oral-2-03	Narra la leyenda recreada en una presentación de dos minutos	Distingue inicio, hechos principales y cierre. Usa la voz para que se entienda el paso de una escena a otra.
+com-oral-2-04	Participa en la ronda y entrega una nota con el resultado	Registra dos acuerdos y resume oralmente el consenso respetando los turnos de intervención.
+com-oral-2-05	Presenta una comparación oral de los dos avisos	Identifica qué comunica cada aviso, con qué tono y qué intención reconoces en la forma de decirlo.
+com-oral-3-01	Participa en el panel con el rol asignado	Cada panelista aporta dos ideas sobre rutas seguras. El moderador conduce una ronda de preguntas.
+com-oral-3-02	Expón en voz alta la comparación de los testimonios	Menciona una coincidencia, una diferencia y cómo el punto de vista explica la diferencia.
+com-oral-3-03	Expón una propuesta frente al problema de residuos	Presenta el problema, los datos del caso y tu propuesta. Responde dos preguntas del público.
+com-oral-3-04	Defiende tu posición en el debate sobre el horario del patio	Formula dos argumentos, responde a una intervención contraria y plantea un posible acuerdo.
+com-oral-3-05	Realiza una entrevista y cierra con una síntesis oral	Formula tres preguntas y dos repreguntas nacidas de las respuestas. Resume los puntos principales con tus palabras.
+com-oral-4-01	Realiza la entrevista radial simulada y entrega el guion	Incluye apertura, tres preguntas, repreguntas surgidas en la conversación y un cierre con la idea principal.
+com-oral-4-02	Modera la conversación sobre el uso compartido del agua	Presenta el tema, distribuye al menos tres turnos, sintetiza las posturas y formula el cierre.
+com-oral-4-03	Presenta un informe oral sobre cómo verificaste el rumor	Enuncia la afirmación, identifica dos fuentes y explica qué pudiste confirmar con ellas.
+com-oral-4-04	Expón una valoración comparativa de los dos discursos	Contrasta sus promesas, evidencia y tono, y sustenta tu valoración con un ejemplo de cada discurso.
+com-oral-4-05	Presenta tu propuesta técnica y participa en las preguntas	Explica los datos que la sostienen, enuncia la propuesta y responde dos preguntas imprevistas.
+com-oral-5-01	Intervén en el foro y entrega una nota con los acuerdos	Defiende tu posición con razones, responde a una postura distinta y anota el acuerdo o la cuestión pendiente.
+com-oral-5-02	Defiende tu propuesta en la audiencia simulada	Explica el problema, la acción y el presupuesto. Responde dos preguntas justificando tus decisiones.
+com-oral-5-03	Presenta un análisis oral de la campaña	Reproduce la afirmación problemática, explica la falacia y refútala con un ejemplo pertinente.
+com-oral-5-04	Participa en la deliberación y entrega el acuerdo escrito	Compara las opciones, recupera una razón de otra persona y registra la decisión y su justificación.
+com-oral-5-05	Presenta una devolución oral sobre el podcast	Cita pasajes para evaluar claridad, uso de evidencia y tono, y propón dos mejoras aplicables.
+com-lectura-1-01	Entrega las respuestas escritas sobre el aviso de la feria	Copia las dos pistas que usaste y explica cómo respaldan tu inferencia.
+com-lectura-1-02	Entrega una ficha sobre el personaje del cuento	Escribe dos rasgos y señala la acción o frase que te permitió reconocer cada uno.
+com-lectura-1-03	Entrega tres respuestas numeradas sobre el horario	Cita el día, la hora o la condición del horario que permite comprobar cada respuesta.
+com-lectura-1-04	Entrega una ficha de interpretación de la palabra «faena»	Indica su significado probable, cita las pistas y muestra una sustitución que conserve el sentido.
+com-lectura-1-05	Entrega una nota de lectura sobre el texto escolar	Formula el tema en una frase y copia dos fragmentos que lo respalden.
+com-lectura-2-01	Entrega un cuadro comparativo de los dos avisos	Anota los datos, el tono y el propósito de cada aviso, y justifica cuál usarías.
+com-lectura-2-02	Entrega la crónica marcada o una tabla de referencias	Localiza cuatro referencias, une cada palabra con su referente y explica cómo se entiende mejor la crónica.
+com-lectura-2-03	Entrega una revisión escrita del reglamento	Identifica dos condiciones omitidas, señala la pista que permite inferir cada una y propone cómo redactarlas.
+com-lectura-2-04	Entrega un cuadro de las tres rutas de la infografía	Transcribe los datos pertinentes y recomienda una ruta citando el dato que sostiene tu elección.
+com-lectura-2-05	Entrega una comparación escrita de los mensajes	Identifica la intención y el tono de cada uno y cita las palabras que te permitieron deducirlos.
+com-lectura-3-01	Entrega un cuadro de contraste de los dos relatos	Recoge la razón expresada por cada testimonio y explica qué posición o experiencia ayuda a entender la diferencia.
+com-lectura-3-02	Entrega una ficha de lectura crítica de la columna	Escribe la tesis, cita dos evidencias y explica qué parte de la tesis sostiene cada una.
+com-lectura-3-03	Entrega un cuadro de la noticia y el afiche	Compara qué datos seleccionan, a qué público se dirigen y qué propósito tiene cada texto.
+com-lectura-3-04	Entrega un esquema de lectura organizado por subtítulos	Anota una idea principal por subtítulo y explica cómo se relacionan con el tema global.
+com-lectura-3-05	Entrega un dictamen breve sobre la afirmación	Identifica la afirmación, cita un dato pertinente de cada texto y explica si la evidencia la sostiene.
+com-lectura-4-01	Entrega un cuadro de evaluación de las fuentes de transporte	Indica tipo, procedencia y límites de cada fuente, y fundamenta cuál es más sólida para la afirmación.
+com-lectura-4-02	Entrega una interpretación comparada de los dos textos	Escribe qué dicen literalmente, qué quieren comunicar con ironía y qué pista revela esa intención en cada texto.
+com-lectura-4-03	Entrega un comentario escrito de la metáfora	Cita la frase, identifica los elementos que vincula y explica el efecto que produce en la crónica.
+com-lectura-4-04	Entrega una ficha de análisis de la publicidad	Nombra las técnicas que identificaste, cita las palabras que las muestran y evalúa su efecto en el público.
+com-lectura-4-05	Entrega una tabla de información incluida y omitida	Señala en qué fuente aparece cada dato y explica cómo cambia la interpretación cuando falta.
+com-lectura-5-01	Entrega una matriz comparativa de las tres posiciones	Registra argumentos y evidencias de cada posición, y justifica cuál está mejor sustentada.
+com-lectura-5-02	Entrega una comparación del editorial y los testimonios	Explica tipo, propósito y aporte de cada texto e identifica qué información ofrecen en conjunto.
+com-lectura-5-03	Entrega una revisión del titular junto a la tabla anotada	Identifica el dato que se omite, explica el sesgo y redacta un nuevo titular que conserve el alcance de los datos.
+com-lectura-5-04	Entrega un análisis escrito del razonamiento de la carta	Cita la afirmación, explica dónde falla el razonamiento y construye un contraejemplo que la refute.
+com-lectura-5-05	Entrega un dictamen de fuentes para la exposición	Evalúa cada texto, selecciona los más confiables con razones y anota qué información conviene verificar.
+com-escritura-1-01	Entrega una hoja de instrucciones para quienes reciben el préstamo	Numera los pasos, usa verbos en imperativo y añade una lista de control con tres criterios como mínimo.
+com-escritura-1-02	Entrega una postal dirigida a una persona concreta	Incluye saludo, dos lugares de Socchabamba descritos con detalles sensoriales y despedida.
+com-escritura-1-03	Entrega el cuento de la tarde de feria imaginada	Presenta a los personajes y el lugar, plantea el problema y escribe un desenlace que lo resuelva.
+com-escritura-1-04	Entrega un anuncio listo para el mural	Indica qué se realizará, cuándo y dónde. Incluye un lema breve y una invitación clara.
+com-escritura-1-05	Entrega una descripción escrita del espacio escolar	Organiza de lo general a lo particular y usa conectores de ubicación y adjetivos que permitan imaginarlo.
+com-escritura-2-01	Entrega la crónica de la actividad simulada	Incluye una entrada, los hechos en orden, una cita y un párrafo de cierre.
+com-escritura-2-02	Entrega la carta de solicitud del espacio de lectura	Dirígela a un destinatario, formula el pedido y apóyalo con dos razones. Cierra con una despedida formal.
+com-escritura-2-03	Entrega una noticia lista para el mural	Incluye titular, una entrada con los datos básicos y un cuerpo que amplíe los hechos de la exposición.
+com-escritura-2-04	Entrega el guion escrito del anuncio comunitario	Marca la entrada, el mensaje, dos recomendaciones y el cierre, con tiempos aproximados por bloque.
+com-escritura-2-05	Entrega una reseña del cuento leído	Presenta el cuento, valora dos aspectos con ejemplos y escribe a quién se lo recomendarías y por qué.
+com-escritura-3-01	Entrega tu artículo de opinión y señala sus partes	Marca tu tesis, dos argumentos con datos de la encuesta, una objeción razonable y tu conclusión.
+com-escritura-3-02	Entrega el informe de la encuesta simulada	Registra el total de respuestas, presenta porcentajes con su base y escribe una conclusión coherente con los resultados.
+com-escritura-3-03	Entrega el perfil del artesano ficticio	Incluye una presentación, datos de su oficio, una anécdota y una cita atribuida al personaje.
+com-escritura-3-04	Entrega la propuesta de intercambio de libros	Describe el problema, el objetivo y las actividades. Indica los recursos y cómo sabrás si se logró el objetivo.
+com-escritura-3-05	Entrega el afiche y la nota informativa marcada	Identifica qué datos de la nota conservaste, organízalos por importancia e incluye una llamada a la acción.
+com-escritura-4-01	Entrega el editorial para la revista escolar	Presenta el problema, formula una tesis, desarróllala con dos argumentos y cierra con una llamada a la acción.
+com-escritura-4-02	Entrega la crónica escrita de la jornada	Ordena los hechos, incorpora dos testimonios atribuidos y contrasta sus puntos de vista en el cierre.
+com-escritura-4-03	Entrega tu columna argumentativa	Formula la tesis, desarrolla dos argumentos, responde una objeción y escribe una conclusión que recupere tu postura.
+com-escritura-4-04	Entrega un informe técnico de la mejora	Describe el problema con datos, presenta la propuesta y su presupuesto, y explica por qué sería viable.
+com-escritura-4-05	Entrega las dos versiones escritas de la campaña	Identifica el público de cada versión, conserva el propósito y señala un cambio de registro que hiciste.
+com-escritura-5-01	Entrega un ensayo sobre memoria oral y comunidad	Plantea una tesis, sustenta dos argumentos con fuentes, responde un contrapunto y formula una conclusión.
+com-escritura-5-02	Entrega el informe de propuesta con su anexo	Incluye resumen, problema, propuesta y viabilidad. Numera las evidencias del anexo y remite a ellas en el texto.
+com-escritura-5-03	Entrega el protocolo escrito de la consulta	Define objetivo, participantes, etapas, reglas de participación y formato para registrar resultados anónimos.
+com-escritura-5-04	Entrega un artículo de respuesta	Explica el sesgo del argumento, cita datos pertinentes, formula una refutación y escribe una conclusión con alcance.
+com-escritura-5-05	Entrega un dossier ordenado para presentar la solicitud	Integra carta, informe del problema, propuesta y anexos. Vincula las afirmaciones del informe con sus evidencias.
+cyt-indaga-1-01	Entrega una ficha de comparación del secado	Registra los tres tiempos por condición, compáralos y define cómo reconocerías que una tira está seca.
+cyt-indaga-1-02	Entrega una tabla de recorridos y un esquema de la rampa	Señala las dos alturas, compara las distancias y explica por qué se suelta la esfera sin empujarla.
+cyt-indaga-1-03	Entrega una tabla de los tiempos de disolución	Compara los granos finos y gruesos y enumera las condiciones que mantendrías iguales al repetir.
+cyt-indaga-1-04	Entrega el dibujo de los niveles y el cálculo de pérdida	Anota cuánta agua perdió cada recipiente y explica cómo alternarás sus posiciones en una repetición.
+cyt-indaga-1-05	Entrega tres dibujos de la sombra o un gráfico de sus longitudes	Rotula hora y longitud, identifica el cambio observado y escribe una predicción que se pueda comprobar.
+cyt-indaga-2-01	Entrega una tabla de temperatura inicial y final por material	Calcula la pérdida de temperatura, explica la diferencia entre vasos y señala qué condiciones se controlan.
+cyt-indaga-2-02	Entrega un plan de prueba para comparar superficies	Define qué vas a cambiar y medir, qué mantendrás igual y cómo registrarás la distancia en cada ensayo.
+cyt-indaga-2-03	Entrega una tabla de cambios de masa del cartón	Indica cómo se obtiene el aumento, compara ambos cartones y señala qué dato falta para aislar el efecto del grosor.
+cyt-indaga-2-04	Entrega un esquema del montaje y una tabla para seis mediciones	Rotula las dos distancias, indica cómo medir el contorno y deja tres casillas por distancia para el resultado.
+cyt-indaga-2-05	Entrega una comparación de tiempos de caída y un plan de repetición	Agrupa los intentos por forma, explica lo que muestran y especifica cómo repetirías la suelta en igualdad de condiciones.
+cyt-indaga-3-01	Entrega un protocolo de comparación de las envolturas	Define controles y réplicas, y deja columnas para temperatura inicial, final y pérdida en cada vaso.
+cyt-indaga-3-02	Entrega un diseño de prueba de erosión con tabla de sedimento	Identifica la bandeja de control, describe cómo recoger y pesar sedimento y compara los gramos registrados.
+cyt-indaga-3-03	Entrega un protocolo del péndulo con los periodos calculados	Divide los tiempos entre las oscilaciones, indica qué mantendrás fijo y explica cómo medirás con menos error.
+cyt-indaga-3-04	Entrega un esquema de la prueba del aire	Marca los volúmenes observados, describe el control sin templar y explica qué comparación permitiría interpretar la diferencia.
+cyt-indaga-3-05	Entrega un registro comparativo de frecuencias de la cuerda	Identifica la tensión de cada grupo, compara sus frecuencias y señala qué se conserva al repetir.
+cyt-indaga-4-01	Entrega un informe breve de rapidez e incertidumbre	Calcula una rapidez representativa, compara la dispersión de los tiempos con la resolución del cronómetro y justifica el redondeo.
+cyt-indaga-4-02	Entrega una tabla de ensayos y una conclusión sobre los reflectores	Compara los registros y su variación, y describe cómo aislarías el aporte del reflector.
+cyt-indaga-4-03	Entrega un esquema y un protocolo de repetición de la botella	Marca profundidades y alcances, indica cómo mantener el nivel y explica cómo recoger los chorros.
+cyt-indaga-4-04	Entrega un protocolo de carga con los resultados de ambos puentes	Define cuándo falla un puente, compara las cargas observadas y explica cómo alternar el orden de ensayo.
+cyt-indaga-4-05	Entrega un diseño para distinguir las dos causas de enfriamiento	Define las condiciones con y sin corriente, anota qué medirás para reconocer evaporación y predice resultados.
+cyt-indaga-5-01	Entrega un informe de las réplicas de ladera	Define tu medida de comparación, analiza centro y variación por modelo y propone una réplica que aclare un resultado.
+cyt-indaga-5-02	Entrega un balance comparativo de energía para las dos rampas	Calcula la diferencia entre energía inicial y de movimiento, declara los supuestos y propone cómo comprobar una pérdida.
+cyt-indaga-5-03	Entrega una tabla comparativa de los dos métodos de tiempo	Muestra su dispersión, indica cuál es más repetible y especifica con qué referencia comprobarías la exactitud.
+cyt-indaga-5-04	Entrega una tabla o gráfica de residuos del modelo de enfriamiento	Calcula observado menos predicho por tiempo, detecta el patrón y explica dónde ajusta peor el modelo.
+cyt-indaga-5-05	Entrega un informe breve de comparación de escalas	Relaciona el volumen y la pérdida térmica de ambos modelos, y propone una prueba que aísle el efecto de la escala.
+cyt-explica-1-01	Entrega un dibujo de los dos vasos con una explicación	Marca dónde aparecen las gotas, de dónde viene el agua y qué observación apoya tu explicación.
+cyt-explica-1-02	Entrega una tabla de las tres mezclas	Clasifica cada mezcla y escribe un método de separación y la propiedad que permite usarlo.
+cyt-explica-1-03	Entrega dos diagramas de luz y sombra	Traza los rayos, marca las dos posiciones del disco y explica por qué cambia el tamaño de la sombra.
+cyt-explica-1-04	Entrega dos esquemas anotados del ave y el insecto	Relaciona pico y patas con funciones posibles y distingue lo observado de lo que inferiste.
+cyt-explica-1-05	Entrega dos dibujos de las laderas de maqueta	Señala con flechas de dónde sale el material, cómo lo arrastra el agua y dónde se deposita.
+cyt-explica-2-01	Entrega una red alimentaria con una predicción	Dibuja flechas de alimento a consumidor y explica un efecto sobre dos seres vivos si disminuyen las hierbas.
+cyt-explica-2-02	Entrega un esquema comparativo de ambos recipientes	Coloca sus temperaturas y dibuja posibles rutas de transferencia de energía que expliquen la diferencia.
+cyt-explica-2-03	Entrega una secuencia ilustrada de cuatro etapas	Ordena la roca y los sedimentos, nombra el proceso de cada cambio e indica la pista que lo caracteriza.
+cyt-explica-2-04	Entrega un esquema con dos columnas, músculo y hoja	Diferencia célula y tejido, y vincula la forma u organización de cada caso con su función.
+cyt-explica-2-05	Entrega un diagrama de la transferencia de energía	Une dedo, banda, recipiente y aire con flechas y explica cómo la vibración llega a percibirse como sonido.
+cyt-explica-3-01	Entrega un balance de energía por habitación	Registra ingreso y pérdida, calcula la energía que queda en cada una y explica un límite del balance.
+cyt-explica-3-02	Entrega una matriz de propiedades de los tres tubos	Usa las observaciones de ablandamiento, peso y forma para recomendar un tubo para la maqueta.
+cyt-explica-3-03	Entrega dos redes anotadas y una explicación comparativa	Marca el cambio de alimento, explica el efecto esperado en cada red y declara un supuesto de la comparación.
+cyt-explica-3-04	Entrega un esquema de partículas en los tres estados	Dibuja cómo cambian separación y movimiento, y explica por qué el vapor se condensa en una superficie fría.
+cyt-explica-3-05	Entrega un cuadro de las dos explicaciones del balón	Contrasta qué predice cada una y explica cuál coincide con que el balón se detenga antes sobre la tela.
+cyt-explica-4-01	Entrega un diagrama del ecosistema con dos tipos de flechas	Distingue flujo de energía y ciclo de materia, y utiliza la observación de algas para justificar un vínculo.
+cyt-explica-4-02	Entrega dos diagramas de cuerpo libre de la caja	Indica dirección y magnitud de las fuerzas, calcula la fuerza neta e interpreta el movimiento en ambos casos.
+cyt-explica-4-03	Entrega una comparación energética de las lámparas	Calcula la energía de cada lámpara en dos horas, compara con el mismo indicador de luz y explica un efecto del montaje.
+cyt-explica-4-04	Entrega un cuadro de Punnett y una explicación breve	Indica combinaciones y proporciones esperadas y explica por qué cuatro descendientes no garantizan un reparto 3:1.
+cyt-explica-4-05	Entrega dos esquemas anotados de las laderas	Señala la evidencia de fractura y explica cómo distinguirías meteorización en el sitio de arrastre de material.
+cyt-explica-5-01	Entrega una ficha comparativa de los sistemas de iluminación	Calcula porcentaje útil y energía no aprovechada en cada uno. Explica una limitación de comparar con esos datos.
+cyt-explica-5-02	Entrega una línea de tiempo del perfil geológico	Ubica las tres edades y diferencia con rótulos lo observado en las capas de tu explicación hipotética del cambio.
+cyt-explica-5-03	Entrega una tabla comparativa y una conclusión escrita	Calcula la pérdida inicial y la recuperación de cada parcela. Propón dos explicaciones y una medición que permita distinguirlas.
+cyt-explica-5-04	Entrega un argumento escrito sobre las partículas del aire	Cita los valores de ambos lugares, explica cómo podría intervenir el viento y delimita tu conclusión a las observaciones.
+cyt-explica-5-05	Entrega una comparación de las dos hipótesis de biodiversidad	Explica qué datos apoyan una pérdida real o una diferencia de detección y diseña una observación para distinguirlas.
+cyt-disena-1-01	Entrega el croquis acotado del soporte y un registro de prueba	Marca los 12 cm, indica el material y anota si el cuaderno se mantuvo abierto durante 20 segundos.
+cyt-disena-1-02	Entrega la caja con separadores o su modelo y una ficha de prueba	Dibuja la ubicación de las tizas y marca cuáles se movieron tras cada una de las tres sacudidas.
+cyt-disena-1-03	Entrega el indicador de cartulina y un registro de observación	Muestra los estados abierto y cerrado, y anota si se distinguieron desde dos metros.
+cyt-disena-1-04	Entrega la maqueta o dos croquis con las sombras marcadas	Identifica la altura de los dos techos, compara la zona sombreada y señala cuál cumple mejor el propósito.
+cyt-disena-1-05	Entrega los dos compartimientos y un conteo de clasificación	Etiqueta papel y plástico y registra cuántas de las doce piezas se ubicaron correctamente.
+cyt-disena-2-01	Entrega el atril de cartón con su ficha de ensayo	Marca las dos posiciones, anota sus ángulos aproximados y muestra si sostuvieron el mismo libro.
+cyt-disena-2-02	Entrega un esquema de las canaletas y una tabla de ensayo	Registra para cada inclinación cuántas de las diez gotas llegan al vaso y cuántas se pierden.
+cyt-disena-2-03	Entrega dos dibujos de cierre y una tabla comparativa	Registra cuánto tarda abrir cada cierre y cuántas fichas se pierden, y señala cuál elegirías.
+cyt-disena-2-04	Entrega los bocetos de los topes y una tabla de prueba	Anota si la puerta se detiene y si deja marcas en las cinco aperturas de cada base.
+cyt-disena-2-05	Entrega un croquis del montaje y un registro de lectura	Marca la posición de pantalla y observador y compara cuántas de las cuatro palabras se leen en cada condición.
+cyt-disena-3-01	Entrega el diseño anotado del aviso y los resultados de audición	Identifica lengüeta y caja resonante, y registra si el aviso se percibe a las dos distancias.
+cyt-disena-3-02	Entrega el croquis de ambas barreras y una tabla de sedimentos	Registra volumen de agua, masa que pasa cada barrera y diferencia respecto a la prueba sin barrera.
+cyt-disena-3-03	Entrega la caja aislante o su esquema y una tabla térmica	Compara temperaturas a 0, 5 y 10 minutos para el aislante y el control de igual tamaño.
+cyt-disena-3-04	Entrega una guía removible de maqueta y su registro	Identifica dónde sujeta el cable desconectado y anota en cuáles de los cinco movimientos se desliza.
+cyt-disena-3-05	Entrega dos croquis de refuerzo y la comparación de carga	Indica luz entre apoyos, si sostienen ocho fichas y la deformación o carga máxima de cada opción.
+cyt-disena-4-01	Entrega un registro de visibilidad del señalizador	Compara cartón blanco y papel brillante en dos ángulos desde dos metros, y justifica tu elección.
+cyt-disena-4-02	Entrega el croquis anterior y posterior del techo	Marca el componente cambiado y compara volúmenes recogidos y pérdidas con la misma cantidad de agua.
+cyt-disena-4-03	Entrega dos esquemas de pantalla y una tabla de iluminación	Registra cinco puntos a igual distancia con cada papel y justifica qué diseño difunde la luz más uniformemente.
+cyt-disena-4-04	Entrega una matriz de prueba de los empaques de papel	Compara deformación y material usado con la misma caída de 20 cm, e identifica el diseño recomendado.
+cyt-disena-4-05	Entrega una ficha de evaluación del recolector de maqueta	Compara el porcentaje recuperado por diseño y explica cómo revisarías el criterio de mantenimiento.
+cyt-disena-5-01	Entrega un informe comparativo de los sistemas de sombra	Registra cobertura y número de piezas, verifica el umbral de 65 % y justifica cuándo conviene el modelo desmontable.
+cyt-disena-5-02	Entrega un informe de aislamiento con registro de repetición	Compara las mediciones con y sin relleno, identifica una fuga probable y propone una prueba para verificarla.
+cyt-disena-5-03	Entrega un protocolo de transporte y una regla de elección	Define el mismo trayecto con 20 hojas, compara pérdidas y material requerido y fija cuándo aceptarías cada soporte.
+cyt-disena-5-04	Entrega un plano acotado y un registro del recorrido	Verifica paso recto y giro con el modelo de 6 cm, y justifica la opción que cumple ambas condiciones.
+cyt-disena-5-05	Entrega un informe de vida útil del organizador	Define qué cuenta como falla, compara ciclos y material añadido, y describe una reparación comprobable.
+social-historia-1-01	Entrega una línea de tiempo de la escuela	Ubica los cuatro hechos con sus fechas y marca cuál se conoce por un testimonio.
+social-historia-1-02	Entrega una tabla con las dos versiones del cambio en la plaza	Anota qué cambió, cuándo y quién lo cuenta. Explica si las versiones pueden coexistir.
+social-historia-1-03	Entrega un cuadro de cambios y permanencias en los objetos	Indica fecha, material, ruedas y uso. Escribe una diferencia y una continuidad respaldadas por las fotos descritas.
+social-historia-1-04	Entrega una línea de tiempo de las tres fuentes del mercado	Ordena los documentos, registra qué informa cada uno y señala un dato que no queda documentado.
+social-historia-1-05	Entrega un esquema de causas y decisión del traslado	Distingue el cierre del puente, el propósito del traslado y la preocupación económica, citando sus fuentes.
+social-historia-2-01	Entrega un cuadro de comparación del acta y el testimonio	Indica qué registra cada fuente y explica por qué contar herramientas no equivale a contar participantes.
+social-historia-2-02	Entrega una cronología del camino con dos croquis	Ubica las fechas de mapas y acta. Señala cuánto cambió la distancia y cómo varió el número de cruces.
+social-historia-2-03	Entrega dos fichas de fuente de las fotografías descritas	Registra fecha, contexto, autor si se conoce, qué se observa y qué no permite afirmar cada imagen.
+social-historia-2-04	Entrega un esquema del cambio de granos a tejido	Relaciona la disponibilidad de agua y la ruta hacia el mercado con el cambio, y señala qué documento respalda cada vínculo.
+social-historia-2-05	Entrega una comparación escrita de las perspectivas sobre el transporte	Contrasta el beneficio que menciona el acta con la preocupación de comerciantes, sin atribuir una sola experiencia a todos.
+social-historia-3-01	Entrega una línea de tiempo a escala local y regional	Ubica el camino, las paradas y la política previa. Explica un vínculo entre ellos e indica qué dato falta para confirmarlo.
+social-historia-3-02	Entrega un cuadro de las fechas y una interpretación	Compara carta, testimonio y aviso. Distingue inscripción e inicio y señala qué discrepancia queda abierta.
+social-historia-3-03	Entrega una tabla de efectos a uno y cinco años	Distingue el cambio de gasto y los cambios posteriores en talleres y demanda. Explica qué vínculo podría comprobarse.
+social-historia-3-04	Entrega un mapa de actores y motivos del conflicto	Asocia cada versión con su fuente, muestra un motivo respaldado y señala otro que requiera verificación.
+social-historia-3-05	Entrega un mapa causal con las rutas de 1980 y 2000	Marca el cruce nuevo y explica cómo se relaciona con el acuerdo entre mercados, indicando una causa alternativa.
+social-historia-4-01	Entrega una línea de tiempo dividida en periodos	Marca los límites que propones y justifica cada corte mediante obras, recorridos o cambios del servicio.
+social-historia-4-02	Entrega una tabla de voces presentes y ausentes	Señala qué incluyen los relatos, identifica dos perspectivas omitidas y formula una pregunta para consultar cada una.
+social-historia-4-03	Entrega un análisis comparativo de las dos actas	Describe el cambio de participación, cita la evidencia disponible y explica qué no se puede afirmar sobre el número de participantes.
+social-historia-4-04	Entrega un cuadro de cobertura de las fuentes de intercambio	Compara fechas, productos y horarios registrados. Explica el límite de usar ambos conteos como prueba de crecimiento.
+social-historia-4-05	Entrega un argumento escrito sobre las causas del traslado	Distingue el problema persistente de la calle y el bloqueo inmediato, y explica cómo se vinculan con la decisión.
+social-historia-5-01	Entrega un ensayo breve sobre la explicación de la crónica	Formula una tesis, contrasta la ruta con el registro de ventas anterior y señala una evidencia adicional necesaria.
+social-historia-5-02	Presenta una exposición y entrega tres fichas de fuente	Anota fecha, tipo, aporte y límite del plano, la entrevista y el folleto. Justifica el orden de exhibición.
+social-historia-5-03	Entrega una revisión de la hipótesis comercial	Compara los registros de ventas y oferentes, explica qué dato contradice o apoya la hipótesis y plantea una alternativa comprobable.
+social-historia-5-04	Entrega dos líneas de tiempo y una comparación escrita	Marca los cortes de 1994 y 2006, justifica qué cambio privilegia cada propuesta y elige según la pregunta histórica.
+social-historia-5-05	Intervén en el debate y entrega una ficha de argumentos	Sustenta tu postura citando las fuentes de fecha y ubicación, e indica una afirmación que sigue sin confirmarse.
+social-ambiente-1-01	Entrega un croquis de la ruta del colegio	Marca inicio, portón, punto de encuentro y obstáculo. Traza con flechas un recorrido que evite C2.
+social-ambiente-1-02	Entrega un mapa de la plaza con leyenda	Ubica sombra, zona de juegos y paso, y propone en el mapa cuándo o dónde colocar las mesas.
+social-ambiente-1-03	Entrega un plano anotado con sus símbolos identificados	Usa la leyenda para señalar local, punto alto y camino de tierra y describe el tramo común entre A y B.
+social-ambiente-1-04	Entrega el croquis con señales y una medida por punto	Ubica la curva, el tramo resbaladizo y el cruce. Indica en qué condición aparece cada riesgo.
+social-ambiente-1-05	Entrega un dibujo de la ladera con dos recorridos del agua	Marca A, B, C y D y diferencia con flechas el trayecto inicial y el desvío causado por la barrera.
+social-ambiente-2-01	Entrega una tabla de superficies por uso	Cuenta pasto, construcciones y paso en los dos mapas. Identifica el uso que cambió y un efecto posible.
+social-ambiente-2-02	Entrega un mapa del recorrido con una tabla de exposición	Marca A y B, registra cuántas personas pasan y explica qué tramo afecta más a quien necesita un paso llano.
+social-ambiente-2-03	Entrega un croquis de acumulación de residuos y una ubicación propuesta	Rotula los conteos, señala el punto crítico y explica por qué colocarías allí o cerca un tacho.
+social-ambiente-2-04	Entrega un perfil y una tabla de pendientes	Rotula ascenso y distancia horizontal de ambos tramos y usa su relación para justificar cuál es más empinado.
+social-ambiente-2-05	Entrega un croquis con tu señal ubicada y dibujada	Marca los dos cruces y sus distancias de visibilidad, y explica cómo la señal permite decidir con anticipación.
+social-ambiente-3-01	Entrega un plano con la ruta elegida y una tabla de alternativas	Compara distancia y anegamiento, justifica la elección y marca qué dato de la ruta C habría que comprobar.
+social-ambiente-3-02	Entrega un mapa de actores y responsabilidades	Ubica hogares, asociación y comité. Relaciona a cada uno con una acción y explica quién registra el caudal.
+social-ambiente-3-03	Entrega un esquema de conectividad antes y después del cambio	Marca distancias por tramo, calcula el recorrido alternativo entre A y C y explica a quién afecta el cambio.
+social-ambiente-3-04	Entrega una ficha comparativa de acceso a servicios	Define un indicador que use tiempo, cantidad u horarios, aplícalo a ambas zonas y explica qué deja fuera.
+social-ambiente-3-05	Entrega el mapa de exposición y una tabla de vulnerabilidad	Distingue por sector el peligro, quién queda expuesto y cómo cambia la posibilidad de salir.
+social-ambiente-4-01	Entrega dos planos con los escenarios y una matriz comparativa	Cuenta viviendas y cobertura, marca las dos celdas protegidas y justifica qué opción equilibra mejor los usos.
+social-ambiente-4-02	Entrega una nota cartográfica con las medidas calculadas	Convierte la distancia con la escala dada y explica qué detalle de los bordes se pierde en el otro mapa.
+social-ambiente-4-03	Entrega una tabla de accesibilidad de las tres paradas	Compara distancia y viajes diarios, explica cómo ponderas ambos criterios y recomienda una parada para un usuario.
+social-ambiente-4-04	Entrega un plano del punto elegido y una nota técnica	Compara distancias a las aulas y al desagüe, traza el recorrido de recolección y sustenta la ubicación.
+social-ambiente-4-05	Entrega un mapa de usos con propuesta de horarios	Identifica las tres necesidades, reserva el paso de dos metros y muestra cómo resolverías los usos simultáneos.
+social-ambiente-5-01	Entrega un plan de reducción de riesgos con mapa	Ubica viviendas expuestas y ruta vulnerable. Asigna responsables a medidas preventivas e indica cómo comprobar su avance.
+social-ambiente-5-02	Entrega una tabla de oferta neta y demanda por escenario	Descuenta pérdidas, calcula saldo o déficit y propone una medida proporcional al escenario deficitario.
+social-ambiente-5-03	Entrega una auditoría breve de los dos mapas	Compara fecha, escala, procedencia y extensión del riesgo. Explica con cuál decisión puedes usar cada mapa.
+social-ambiente-5-04	Entrega una propuesta de movilidad con un plano y cifras	Usa los resultados de la consulta y compara sombra y cruces. Propón una medida y un indicador de seguimiento.
+social-ambiente-5-05	Entrega un esquema de la microcuenca y un análisis acumulado	Vincula los tres cambios con el caudal medido y propone un registro para distinguir sus posibles contribuciones.
+social-economia-1-01	Entrega una lista de compra priorizada	Marca lo imprescindible, suma los costos dentro de S/ 24 y explica qué gasto dejas para después.
+social-economia-1-02	Entrega el presupuesto de útiles	Registra cantidad, precio, total y saldo a partir de S/ 20.
+social-economia-1-03	Realiza el intercambio y entrega un comprobante de práctica	Escribe lo comprado, total, monto entregado y vuelto para que ambos roles puedan verificar la cuenta.
+social-economia-1-04	Entrega una tabla de gastos fijos y variables	Clasifica los cuatro gastos y explica con un ejemplo cuál cambia cuando hay más salidas o lotes.
+social-economia-1-05	Entrega un calendario para la meta de ahorro elegida	Indica por qué te sirve la meta, anota el ahorro acumulado por semana y marca cuándo llegas al precio.
+social-economia-2-01	Entrega un cuadro de compra para cubrir 400 g	Calcula el precio por la misma unidad y el gasto real en paquetes enteros. Explica la opción más conveniente.
+social-economia-2-02	Entrega una ficha de evaluación del afiche	Compara el costo total y por unidad, y explica qué te conviene si solo necesitas una unidad.
+social-economia-2-03	Entrega un calendario de ahorro antes y después del imprevisto	Señala el saldo inicial, la nueva meta y la primera semana en que el ahorro alcanza para pagarla.
+social-economia-2-04	Entrega una tabla de costos de las dos actividades	Separa costos fijos y por participante, calcula ambos escenarios y recomienda una opción para cada aforo.
+social-economia-2-05	Entrega un diagrama del circuito del dinero	Dibuja montos y flechas entre hogar, vendedor, insumos y transporte, y anota lo que le queda al vendedor.
+social-economia-3-01	Entrega una tabla de ventas e ingresos de ambos días	Calcula los ingresos, compara cantidades y precios y explica por qué los datos no prueban por sí solos una causa.
+social-economia-3-02	Entrega una tabla de comisiones para los tres montos	Calcula la comisión fija y porcentual, indica el punto de igualdad y elige el medio en cada caso.
+social-economia-3-03	Entrega un flujo de caja por semana	Muestra saldo inicial, ingresos, egresos y saldo final. Señala qué ocurre la semana sin ingresos.
+social-economia-3-04	Entrega una recomendación de compra con dos escenarios	Compara el pago total y cuánto se perdería al devolver, citando las condiciones de ambos contratos.
+social-economia-3-05	Entrega un presupuesto revisado tras el alza	Compara el costo de los diez insumos antes y después, calcula cuántos puedes comprar y justifica una alternativa.
+social-economia-4-01	Entrega una comparación del rendimiento neto de ambos ahorros	Calcula interés, cargo y ganancia final de cada contrato y justifica tu elección.
+social-economia-4-02	Entrega un cuadro de ingresos, costos y resultado de los tres escenarios	Separa costo fijo y variable por nivel de ventas y señala cuándo el puesto gana o pierde dinero.
+social-economia-4-03	Entrega un presupuesto de la asociación con una recomendación	Calcula la reserva, resta los gastos fijos, compara las dos acciones y comprueba que respetas la meta de ahorro.
+social-economia-4-04	Entrega una consulta escrita al vendedor simulado	Indica fecha, defecto, condición de devolución y pedido concreto. Menciona el comprobante ficticio que adjuntarías.
+social-economia-4-05	Entrega una ficha de comparación del crédito	Registra monto recibido, devolución, cargos y costo total de cada opción. Justifica la decisión usando esos datos.
+social-economia-5-01	Entrega una recomendación de financiamiento con dos escenarios	Compara costo y flexibilidad cuando se paga a tiempo y cuando cae el ingreso. Explica cuándo cambia tu elección.
+social-economia-5-02	Entrega un análisis comparativo de las dos medidas de consumo	Calcula el beneficio por hogar para compras representativas y contrapón monto, cobertura y costo de cada opción.
+social-economia-5-03	Entrega un reporte de distribución del presupuesto simulado	Calcula la participación de cada servicio y el saldo, y explica cómo se relacionan recursos públicos y servicios.
+social-economia-5-04	Entrega un aviso corregido junto con el cálculo del crédito	Suma los cargos, muestra el costo real sobre el monto recibido y sustituye la afirmación engañosa por una verificable.
+social-economia-5-05	Entrega una comparación de los efectos del alza para hogar y comercio	Calcula cambios en gasto e ingresos, declara los supuestos y justifica una respuesta plausible para cada actor.
+ingles-oral-1-01	Da las indicaciones en inglés usando el plano	Ubica el aula y la biblioteca, y comprueba que tu compañero pueda seguir el recorrido que explicaste.
+ingles-oral-1-02	Haz el diálogo de la feria en inglés	Pregunta a qué hora empieza la lectura o el juego, responde y repite la hora para confirmarla.
+ingles-oral-1-03	Presenta oralmente a Rosa en inglés	Menciona el lugar de origen y sus intereses ficticios y contesta una pregunta del visitante.
+ingles-oral-1-04	Representa la compra en inglés	Pide dos plátanos, pregunta cuánto cuestan y confirma el precio que te dice quien vende.
+ingles-oral-1-05	Presenta tres pistas orales en inglés	Describe propiedades o uso sin decir el nombre y confirma si tu compañero identificó el objeto.
+ingles-oral-2-01	Realiza la entrevista en inglés	Pregunta por la hora de apertura, la forma de venta y el horario del viernes. Añade una repregunta.
+ingles-oral-2-02	Explica en inglés cómo se juega	Indica quién actúa por turno, cómo se gana un punto y aclara una regla después de una pregunta.
+ingles-oral-2-03	Representa un diálogo en inglés sobre los dos planes	Compara lugar, horario y condición del clima y di con tu pareja qué plan eligieron.
+ingles-oral-2-04	Atiende al visitante en un diálogo en inglés	Salúdalo, di a qué hora abre la exposición e indica dónde puede esperar.
+ingles-oral-2-05	Da las instrucciones en inglés y ensáyalas con una pareja	Menciona el libro, el papel y la devolución. Conserva el guion y marca el paso que aclaraste tras el ensayo.
+ingles-oral-3-01	Da un aviso correctivo en inglés	Contrasta la hora anterior con la nueva, menciona el nuevo salón y explica por qué hay que actualizar el aviso.
+ingles-oral-3-02	Representa en inglés una decisión sobre el viaje	Compara salidas y llegadas de ambas opciones, y justifica una que llegue antes del límite indicado.
+ingles-oral-3-03	Realiza la entrevista al guía y una síntesis en inglés	Pregunta por el motivo de las señales y el tramo sin marcar. Termina resumiendo lo que explicó el guía.
+ingles-oral-3-04	Participa en una discusión en inglés sobre el puesto	Explica una consecuencia para el tránsito y otra para la sombra, responde a una razón de tu pareja y comunica la decisión.
+ingles-oral-3-05	Presenta oralmente en inglés el plan de tu compañero	Pregunta por el apoyo necesario, distingue cuándo actúa cada voluntario y confirma que tu síntesis respeta su plan.
+ingles-oral-4-01	Presenta el proyecto al visitante en inglés	Explica para qué sirve, cita su peso o su prueba y aclara la limitación del soporte al aire libre.
+ingles-oral-4-02	Representa la negociación y confirma el acuerdo en inglés	Menciona la restricción del proyector y anuncia a qué hora y en qué lugar se reúne cada club.
+ingles-oral-4-03	Presenta una evaluación oral de ambos avisos en inglés	Cita qué información falta en uno y explica qué acción puede realizar el público con el aviso más preciso.
+ingles-oral-4-04	Participa en una discusión en inglés y comunica el acuerdo	Usa los datos de copias y estudiantes, explica quién tendría acceso y responde a una dificultad de tu plan.
+ingles-oral-4-05	Lee el reporte radial y responde dos preguntas en inglés	Aclara de quiénes son las respuestas y qué decisión permite considerar la consulta.
+ingles-oral-5-01	Modera el panel simulado en inglés	Da la palabra a ambas partes, reformula sus restricciones, sintetiza una opción y confirma si hay acuerdo.
+ingles-oral-5-02	Defiende una opción de señalización en inglés	Compara los dos resultados de prueba, considera el cambio semanal de distribución y responde a una pregunta de costo.
+ingles-oral-5-03	Presenta la orientación en inglés y una idea clave en español	Explica qué comparten organizador y visitante y da la instrucción de acceso que satisface ambas necesidades.
+ingles-oral-5-04	Defiende en inglés una opción ante la objeción de transporte	Usa costos y tiempos y explica con qué condición de horario o disponibilidad cambiaría tu recomendación.
+ingles-oral-5-05	Presenta dos intervenciones breves en inglés	Identifica qué frase del aviso excluye o generaliza y pronuncia una versión inclusiva que cumpla el propósito.
+ingles-lectura-1-01	Entrega una respuesta escrita sobre los letreros	Indica dónde puede participar Ivo sin libro y copia la frase en inglés que lo demuestra.
+ingles-lectura-1-02	Entrega el plano marcado y una respuesta escrita	Señala el lugar pedido y copia la etiqueta en inglés que indica su posición respecto al aula 2.
+ingles-lectura-1-03	Entrega dos respuestas numeradas sobre la tarjeta de reglas	Identifica qué se hace primero y qué acción está prohibida. Cita en inglés la instrucción que respalda cada respuesta.
+ingles-lectura-1-04	Entrega una ficha de identificación de la mochila	Elige el aviso que coincide, cita color y marca en inglés e indica dónde y cuándo preguntar.
+ingles-lectura-1-05	Entrega dos respuestas sobre el pie de foto	Cita en inglés un detalle que se muestra y escribe un dato que el texto no aporta.
+ingles-lectura-2-01	Entrega un cuadro de la regla y su excepción	Cita la frase inglesa de cada aviso y explica qué hacer si la biblioteca está cerrada.
+ingles-lectura-2-02	Entrega una respuesta sobre el cambio de itinerario	Indica adónde fueron primero y copia el fragmento en inglés que explica el motivo.
+ingles-lectura-2-03	Entrega una inferencia escrita sobre cómo se siente quien habla	Nombra una emoción probable, cita la pista en inglés y explica la relación entre ambas.
+ingles-lectura-2-04	Entrega una decisión escrita sobre el viaje del martes	Cita la condición en inglés sobre el horario de las 9:45 e identifica un horario aplicable.
+ingles-lectura-2-05	Entrega un cuadro de los dos encabezados del folleto	Copia cada encabezado en inglés y explica qué información ayuda a encontrar al visitante.
+ingles-lectura-3-01	Entrega una verificación escrita de la supuesta contradicción	Cita ambos conteos y sus periodos en inglés y explica por qué pueden ser compatibles.
+ingles-lectura-3-02	Entrega una tabla comparativa de la reseña y el aviso	Cita una frase inglesa de cada texto y explica qué evidencia ofrece y para qué lector sirve.
+ingles-lectura-3-03	Entrega una interpretación escrita del propósito del cartel	Cita una instrucción y el dato de la prueba en inglés, y explica qué conducta intenta motivar.
+ingles-lectura-3-04	Entrega un itinerario breve para el caso de puerta cerrada	Cita la regla, la excepción y la advertencia en inglés y escribe qué haría el visitante en orden.
+ingles-lectura-3-05	Entrega una comparación escrita de ambos relatos	Cita en inglés un dato de cada relato y distingue la perspectiva y el periodo al que se refiere.
+ingles-lectura-4-01	Entrega una evaluación de la afirmación del folleto	Cita las frases inglesas que discrepan y explica qué tramo del recorrido requiere una descripción más precisa.
+ingles-lectura-4-02	Entrega una ficha de revisión de la afirmación sobre caminar	Cita el promedio y la muestra en inglés y explica por qué la conclusión no se extiende a todo el alumnado.
+ingles-lectura-4-03	Entrega el titular promocional corregido en inglés y una explicación	Recupera los conteos y el periodo de la nota, y señala qué información omitía el titular.
+ingles-lectura-4-04	Entrega un croquis de la ruta del visitante con notas	Marca entrada, giro hacia la biblioteca y salida restringida. Cita las instrucciones en inglés que justifican la ruta.
+ingles-lectura-4-05	Entrega un cuadro de las dos propuestas	Cita la generalización y el resultado de prueba en inglés y explica cuál ofrece respaldo más verificable.
+ingles-lectura-5-01	Entrega una matriz de verificación de los tres textos	Distingue medida, testimonio y publicidad. Para cada afirmación, cita el dato en inglés y explica qué falta comprobar.
+ingles-lectura-5-02	Entrega una corrección del anuncio en inglés	Cita el resultado de la nota, ajusta alcance y condiciones y explica qué generalización corregiste.
+ingles-lectura-5-03	Entrega un resumen del conflicto en inglés y español	Representa ambas posturas, cita una frase inglesa por postura e identifica el punto de desacuerdo.
+ingles-lectura-5-04	Entrega un dictamen de confiabilidad de los dos artículos	Cita en inglés los datos de fecha, muestra o atribución disponibles y explica qué fuente puede comprobarse mejor.
+ingles-lectura-5-05	Entrega un orden de las tres recomendaciones con razones	Explica qué respalda cada una, cita en inglés los datos o testimonios y añade un límite de la consulta.
+ingles-escritura-1-01	Entrega una etiqueta de exposición en inglés	Escribe el nombre del mapa, el material reutilizado y una instrucción clara para usarlo.
+ingles-escritura-1-02	Entrega una nota de agradecimiento en inglés	Incluye saludo, agradecimiento por la acción concreta de la visita del viernes y despedida.
+ingles-escritura-1-03	Entrega cuatro indicaciones numeradas en inglés	Incluye salida desde el portón, tramo recto, giro a la izquierda y destino en la biblioteca.
+ingles-escritura-1-04	Entrega dos invitaciones en inglés, una personal y otra para el mural	En ambas incluye club, día, hora, salón y el material que debe llevarse.
+ingles-escritura-1-05	Entrega un aviso de objeto encontrado en inglés	Describe cuaderno, color y estrella, e indica dónde reclamarlo sin escribir nombres reales.
+ingles-escritura-2-01	Entrega un correo en inglés dirigido al visitante	Responde con hora y lugar, distingue el círculo gratuito del intercambio con requisito y cierra con un saludo.
+ingles-escritura-2-02	Entrega una guía de préstamo de tres pasos en inglés	Explica qué se toma, qué se hace con el papel y dónde o cuándo se devuelve el artículo.
+ingles-escritura-2-03	Entrega un párrafo descriptivo en inglés sobre el mercado ficticio	Usa expresiones de lugar para ubicar la fruta, las telas y el corredor central.
+ingles-escritura-2-04	Entrega un cartel con reglas en inglés	Indica cómo mantener el paso libre y cuándo pedir ayuda. Explica el motivo de una de las reglas.
+ingles-escritura-2-05	Entrega una recomendación breve en inglés	Compara ambos horarios y explica cuál se ajusta a la persona disponible el jueves.
+ingles-escritura-3-01	Entrega un folleto en inglés con mapa y leyenda	Define G, H y L e indica el recorrido del portón al salón y de ahí a la biblioteca.
+ingles-escritura-3-02	Entrega un mininforme en inglés de la consulta	Incluye el total, compara las tres preferencias con sus recuentos o proporciones y señala un límite de la encuesta.
+ingles-escritura-3-03	Entrega un correo formal en inglés solicitando el cambio	Menciona el conflicto de sala, propone pasar de las 10 a las 11 y pide confirmación.
+ingles-escritura-3-04	Entrega una reseña breve en inglés	Separa el resumen de cómo se resolvió el problema de tu valoración, y apoya esta con una escena.
+ingles-escritura-3-05	Entrega una nota de proyecto en inglés	Describe los dos soportes, incorpora el resultado del desmontaje y explica una limitación del diseño.
+ingles-escritura-4-01	Entrega una recomendación escrita en inglés	Evalúa rótulos y recorrido con criterios distintos, usa los dos resultados de prueba y justifica la prioridad.
+ingles-escritura-4-02	Entrega una columna de opinión en inglés	Declara tu postura, usa los datos sobre copias y acceso digital, y responde una objeción pertinente.
+ingles-escritura-4-03	Entrega el informe de exposición en inglés	Explica el contexto escolar al visitante e incluye número de carteles, visitantes y duración.
+ingles-escritura-4-04	Entrega una respuesta formal en inglés	Reconoce el comentario sobre paso y señales y especifica qué mejora aplicarías y cómo verificarla.
+ingles-escritura-4-05	Entrega el texto turístico revisado en inglés y una nota de edición	Usa los datos de duración y puestos, y explica qué afirmación eliminaste o corregiste y por qué.
+ingles-escritura-5-01	Entrega una propuesta en inglés y un resumen en español	Describe ambas opciones, usa los datos de la prueba y explica por qué propones el formato o la combinación.
+ingles-escritura-5-02	Entrega un informe de política escolar en inglés	Describe el problema, recomienda una medida para los rótulos o el giro, cita la evidencia y define cómo evaluarla.
+ingles-escritura-5-03	Entrega una respuesta argumentada y un titular alternativo en inglés	Distingue apoyo y falta de respuesta en la encuesta y corrige la afirmación sin aumentar su alcance.
+ingles-escritura-5-04	Entrega un aviso formal y un mensaje a un compañero en inglés	Conserva la puerta, la hora y la razón en ambas versiones, y adapta el registro al destinatario.
+ingles-escritura-5-05	Entrega el informe revisado en inglés con notas de fuente	Distingue prototipos utilizables y por reparar, vincula los datos a sus notas y señala qué cambiaste tras la objeción.
+fisica-motricidad-1-01	Demuestra el circuito y entrega un dibujo de sus tres marcas	Indica en cuál te detuviste con más control y qué apoyo usaste en tu variante.
+fisica-motricidad-1-02	Demuestra el recorrido y entrega un plano con flechas	Marca izquierda, derecha y pausa. Indica qué señal cambiaste y cómo cambió el trayecto.
+fisica-motricidad-1-03	Demuestra una postura de equilibrio y entrega una ficha de elección	Dibuja el apoyo elegido y explica qué te permitió mantener la pausa con control.
+fisica-motricidad-1-04	Presenta los tres gestos en el orden de la historia	Entrega un dibujo o nota con salida, búsqueda y llegada, marcando qué orden entendió el público.
+fisica-motricidad-1-05	Demuestra los lanzamientos y entrega un registro sencillo	Anota por tamaño de blanco los intentos y aciertos, y describe un ajuste del lanzamiento.
+fisica-motricidad-2-01	Demuestra el recorrido con los dos ritmos	Entrega un esquema de las cuatro marcas e indica qué paso cambiaste para conservar la orientación.
+fisica-motricidad-2-02	Demuestra cómo cruzas las dos líneas y entrega un registro	Indica qué salto suave o paso usaste en cada ronda y por qué elegiste la variante final.
+fisica-motricidad-2-03	Presenten el diálogo gestual y una nota de pareja	Muestren ambos roles, marquen el cambio de ritmo y anoten cómo se entendió la pregunta.
+fisica-motricidad-2-04	Demuestra dos maneras de trasladar la tarjeta y entrega un dibujo	Señala el apoyo de cada variante e indica en cuál mantuviste mejor el control.
+fisica-motricidad-2-05	Presenten un recorrido con dos variantes y un esquema de transiciones	Dibujen dónde usar la base ancha o el giro sentado y qué señal indica el cambio.
+fisica-motricidad-3-01	Presenten una secuencia de ocho pulsos y entreguen su guion	Ubica las cuatro acciones del aula, señala el pulso revisado y explica qué cambió al ensayar.
+fisica-motricidad-3-02	Entrega un registro de los lanzamientos antes y después del ajuste	Dibuja dónde cayeron, anota qué cambiaste en el cuerpo o la salida y compara la precisión.
+fisica-motricidad-3-03	Demuestra las transiciones y entrega un esquema del circuito	Identifica los apoyos, marca el tramo estrecho y justifica el trayecto alternativo.
+fisica-motricidad-3-04	Presenta una improvisación y entrega un mapa breve de movimientos	Marca tres direcciones, las señales de tempo y cómo mantuviste distancia sin contacto.
+fisica-motricidad-3-05	Demuestra el reto y entrega una comparación de intentos	Describe cómo moviste las fichas antes y después del cambio y qué observaste en el control.
+fisica-motricidad-4-01	Entrega dos croquis y demuestra una ruta	Ubica paso ancho, giro y salida. Indica cuándo usarías cada recorrido para lograr el mismo objetivo de equilibrio.
+fisica-motricidad-4-02	Presenta la secuencia expresiva y entrega el guion corporal	Vincula acercamiento, separación y pausa con el problema y su resolución sin contacto.
+fisica-motricidad-4-03	Demuestra la secuencia a dos velocidades y entrega tu autoevaluación	Registra por ritmo el control de apoyos y la continuidad, y propone un ajuste con base en lo observado.
+fisica-motricidad-4-04	Entrega una ficha con tres variantes de puntería y demuestra una	Especifica blanco, distancia y criterio para avanzar de variante según el progreso individual.
+fisica-motricidad-4-05	Presenten la composición y entreguen un esquema de posiciones	Marquen dos simetrías, una transición de contraste y la variante de gestos sin desplazamiento.
+fisica-motricidad-5-01	Presenta una demostración en tres variantes y entrega el guion	Describe la opción de pie, sentada y con apoyo y marca las tres señales que conservan la intención.
+fisica-motricidad-5-02	Presenten el montaje y entreguen un guion de escenas	Relacionen los tres momentos de cooperación con sus gestos y describan una variante sin desplazamiento.
+fisica-motricidad-5-03	Demuestra la rutina ajustada y entrega un registro comparativo	Contrasta los cambios de ritmo y amplitud en el segundo giro, y explica cuál recuperó el control.
+fisica-motricidad-5-04	Presenta la secuencia y entrega una ficha de evaluación entre grupos	Anota tus dos decisiones, el resultado de orientación y una mejora basada en un indicador acordado.
+fisica-motricidad-5-05	Entrega un portafolio con croquis de ambos espacios	Registra un ajuste de recorrido y uno de amplitud o posición, y explica cómo conservaste la intención expresiva.
+fisica-salud-1-01	Entrega una ficha de tres momentos de la caminata	Marca si pudiste hablar antes, durante y al final, y anota cuándo ajustarías el ritmo.
+fisica-salud-1-02	Entrega una tarjeta con tres pausas de la jornada	Vincula cada pausa con la actividad anterior y describe cómo hacerla en versión sentada.
+fisica-salud-1-03	Entrega un recordatorio dibujado de hidratación	Indica dónde acceder al agua de la práctica y en qué momentos hacerlo antes y después del juego.
+fisica-salud-1-04	Demuestra el traslado y entrega un esquema de postura	Indica cómo sostener la cartulina cerca del cuerpo y qué revisaste para despejar la ruta.
+fisica-salud-1-05	Demuestra una activación suave y entrega la secuencia dibujada	Ordena tres movimientos progresivos e indica qué variante usarías con poco espacio.
+fisica-salud-2-01	Entrega un horario anotado de trabajo, movimiento y pausas	Ubica las dos pausas cortas, indica su duración y propone una alternativa para una de ellas.
+fisica-salud-2-02	Entrega una tabla de comparación de los juegos	Registra esfuerzo percibido y posibilidad de hablar tras cada juego y explica qué opción ajustarías.
+fisica-salud-2-03	Demuestra la recuperación y entrega una tarjeta de pasos	Ordena la caminata lenta y el reposo e indica qué señal te haría bajar el ritmo o detenerte.
+fisica-salud-2-04	Entrega un horario de la tarde ficticia	Distribuye tareas, descanso y movimiento, y anota una adaptación viable para lluvia.
+fisica-salud-2-05	Demuestra tres movimientos adaptados y entrega un plano de 2 × 2 m	Indica posición, separación y cambio de amplitud o desplazamiento necesario para evitar contacto.
+fisica-salud-3-01	Entrega un calendario semanal con alternativas de esfuerzo	Indica duración, actividad y opción más suave en cada sesión, y explica qué ajustarías tras el miércoles.
+fisica-salud-3-02	Entrega un guion de activación para el encuentro	Ordena movilidad, desplazamiento y pases blandos, y señala cómo sabrás que el grupo puede pasar a la siguiente fase.
+fisica-salud-3-03	Entrega un mapa sencillo y un plan de acceso al agua	Marca los puntos de ingreso y patio, explica cuándo usar cada uno y propone una solución para la distancia.
+fisica-salud-3-04	Entrega una lista de revisión de escritura y traslado de papeles	Registra altura, alcance y pausa recomendados para ambas tareas y muestra un ajuste que puedas comprobar.
+fisica-salud-3-05	Entrega tres tarjetas de movimiento para un día de lluvia	Incluye espacio necesario, modalidad individual o en pareja y una forma de reducir intensidad en cada tarjeta.
+fisica-salud-4-01	Entrega una tabla del programa de tres semanas	Identifica qué variable aumenta cada semana, qué mantienes y qué alternativa usarías ante cansancio.
+fisica-salud-4-02	Entrega una revisión escrita de las dos promesas del anuncio	Cita las afirmaciones, pide evidencia para cada una y reescribe un mensaje prudente de actividad.
+fisica-salud-4-03	Entrega dos horarios comparados con un criterio de evaluación	Marca las pausas de cada opción y explica qué observarías para decidir cuál favorece la recuperación.
+fisica-salud-4-04	Entrega dos esquemas de calentamiento y una comparación	Ordena el inicio y la progresión para caminar y lanzar, y explica una diferencia ligada al propósito.
+fisica-salud-4-05	Entrega un plano de uso de espacios y una pauta de rotación	Ubica descanso, opción suave y práctica principal, e indica cómo cambiaría de estación cada grupo.
+fisica-salud-5-01	Entrega una bitácora revisada y una regla de autoajuste	Resume las sesiones cómodas, exigentes y omitidas y explica qué registrarás para evaluar el cambio.
+fisica-salud-5-02	Entrega una propuesta de recreación con mapa de trayectos	Compara ancho y sombra, ofrece más de una forma de participar y redacta una pregunta para consultar a los usuarios.
+fisica-salud-5-03	Entrega una auditoría breve del mensaje comercial	Cita la promesa, plantea qué medida y comparación permitirían comprobarla y redacta una respuesta sustentada.
+fisica-salud-5-04	Entrega un plan semanal de pausas, descanso y movimiento	Ubica opciones realistas junto a los exámenes y define qué revisarás al final de la semana para ajustar el plan.
+fisica-salud-5-05	Entrega un informe del plan piloto y su evaluación	Compara participaciones y proporciones, explica la influencia posible del horario y propone otro indicador o control.
+fisica-sociomotriz-1-01	Demuestren el traslado y entreguen una ficha de turnos	Anoten quién guía y quién recoge en cada ronda, y qué señal permitió actuar sin contacto.
+fisica-sociomotriz-1-02	Demuestren dos relevos y entreguen la tabla de participación	Marquen los roles por ronda y cómo interviene quien elige la variante sin desplazamiento.
+fisica-sociomotriz-1-03	Demuestren la ronda de pases y entreguen los acuerdos	Indiquen la señal de turno, cómo participan personas distintas y qué hacen cuando un pase falla.
+fisica-sociomotriz-1-04	Demuestren el juego por turnos y entreguen su registro	Anoten qué equipo lanza o recoge en cada ronda y comparen la espera tras cambiar los roles.
+fisica-sociomotriz-1-05	Entreguen una ficha con dos cambios de regla y prueben uno	Expliquen qué rol quedaba excluido e indiquen cómo participó después del cambio.
+fisica-sociomotriz-2-01	Demuestren los pases y entreguen un plano de tres zonas	Relacionen cada ronda con quien pasa, recibe y observa. Anoten si hubo participación en las zonas.
+fisica-sociomotriz-2-02	Entreguen las reglas del juego y hagan una demostración	Marquen los límites, indiquen cómo pasar sin contacto y expliquen qué ocurre si la pelota cae o sale.
+fisica-sociomotriz-2-03	Demuestren la ruta y entreguen un esquema de responsabilidades	Señalen las tres marcas, quién hace de guía o lleva la ficha y cuándo se intercambian las funciones.
+fisica-sociomotriz-2-04	Representen el desacuerdo y entreguen un procedimiento escrito	Indiquen quién observa, qué marca revisa el grupo y cuándo se repite la jugada.
+fisica-sociomotriz-2-05	Demuestren dos apoyos y entreguen un croquis táctico	Marquen dónde se detiene quien tiene la ficha y cómo se ofrecen dos opciones de pase sin contacto.
+fisica-sociomotriz-3-01	Entreguen un registro de dos rondas y un croquis táctico	Anoten pases logrados por estrategia y expliquen qué espacios favorecieron el avance.
+fisica-sociomotriz-3-02	Entreguen una tabla de intervenciones por zona y ronda	Comparen roles fijos y rotativos, comprueben si hubo participación en las tres zonas y justifiquen su elección.
+fisica-sociomotriz-3-03	Entreguen el registro del relevo antes y después del cambio	Identifiquen la señal o posición modificada y comparen esperas e intercambios confusos.
+fisica-sociomotriz-3-04	Entrega dos dibujos de jugadas con una comparación	Marca la línea objetivo y espacios libres y explica qué decisión favorece avanzar sin contacto.
+fisica-sociomotriz-3-05	Entreguen el calendario y las reglas de la liga	Asignen equipos, arbitraje rotativo y variantes de participación, e indiquen qué harán ante una inasistencia.
+fisica-sociomotriz-4-01	Entreguen una tabla de resultados de las dos reglas	Registren pases y participantes distintos por ronda, y recomienden la regla que distribuya mejor los turnos.
+fisica-sociomotriz-4-02	Entreguen dos diagramas tácticos y demuestren la adaptación	Marquen las posiciones y señales en cancha ancha y estrecha y expliquen cómo evitan el contacto.
+fisica-sociomotriz-4-03	Entreguen las dos fichas de observación entre grupos	Registren los mismos dos indicadores para ambas estrategias y escriban una mejora acordada a partir de los datos.
+fisica-sociomotriz-4-04	Representen tres arbitrajes y entreguen un acta breve	Por jugada anoten la regla citada, las versiones escuchadas, la decisión y cómo se reinició.
+fisica-sociomotriz-4-05	Entreguen un esquema de roles antes y después del ajuste	Registren quién queda sin intervención y expliquen cómo cambia su participación con la nueva distribución.
+fisica-sociomotriz-5-01	Entreguen el programa del encuentro y un registro de participación	Incluyan opciones de roles por ronda y justifiquen un cambio ante la menor participación observada.
+fisica-sociomotriz-5-02	Entreguen un reglamento y un registro de prueba con otro equipo	Describan tres formas de aportar, incluida una sentada, y documenten una regla ajustada tras el ensayo.
+fisica-sociomotriz-5-03	Entreguen un cuadro de comparación de las dos tácticas	Contrasten pases e interrupciones, expliquen su efecto en el equipo y defiendan una opción.
+fisica-sociomotriz-5-04	Entreguen el protocolo de mediación y demuestren su uso	Anoten en tres casos quién escucha, qué se verifica, cómo se acuerda el reinicio y cómo quedó resuelto.
+fisica-sociomotriz-5-05	Entreguen un informe táctico de las dos rondas	Comparen pases y personas sin turno, justifiquen un ajuste de roles y expliquen cómo comprobarán la mejora.
+ept-proyecto-1-01	Entrega dos bocetos y el rótulo elegido	Escribe planta y código, marca las medidas y registra cuál se pudo leer a dos metros.
+ept-proyecto-1-02	Entrega la funda o maqueta de papel y una ficha de ensayo	Marca las medidas del cuaderno y las solapas, y anota si la funda se retira con facilidad en cada uno de los tres usos.
+ept-proyecto-1-03	Entrega un plan de orden y una hoja de control anónima	Etiqueta las tres cajas, asigna roles y muestra cómo se detecta que falta una pieza.
+ept-proyecto-1-04	Entrega el cartel de intercambio y un registro de la prueba	Aclara qué traer, dónde entregarlo y quién lo recibe. Anota qué entendieron los dos lectores.
+ept-proyecto-1-05	Entrega un boceto del organizador y una ficha por usuario ficticio	Marca las zonas de lápices y tarjetas y compara cómo se encuentra cada objeto durante la prueba.
+ept-proyecto-2-01	Entrega el diario de usuarios y un cartel para el compostaje	Anota las dos dudas, explica qué se deposita e indica quién revisará el sistema y cuándo.
+ept-proyecto-2-02	Entrega el empaque reutilizable con un registro de prueba	Identifica los tres objetos, registra el resultado de abrir y cerrar dos veces y mide el residuo de papel.
+ept-proyecto-2-03	Entrega el inventario y una hoja de dos préstamos simulados	Incluye códigos de herramientas, turno y devolución, y marca cómo se distingue un préstamo del otro.
+ept-proyecto-2-04	Entrega la bolsa de muestra y su ficha de prueba	Describe el cierre, indica si entraron las tres cartulinas y registra si se mantuvieron dentro durante el traslado.
+ept-proyecto-2-05	Entrega un cuadro de presupuesto y roles de la feria	Calcula insumos y cartel, comprueba el saldo y asigna quién produce, presenta y controla materiales.
+ept-proyecto-3-01	Entrega una comparación de los dos riegos de maqueta	Incluye costo y diferencia de reparto entre vasos, y justifica qué prototipo usarías para el huerto.
+ept-proyecto-3-02	Entrega las dos versiones de la etiqueta y una tabla de lectura	Registra antes y después cuántas personas leen el nombre y siguen la indicación. Explica qué cambiaste.
+ept-proyecto-3-03	Entrega un plan de reparación con cronograma	Calcula cuántas carpetas se pueden atender con el tiempo y material disponibles, y explica qué harás con las restantes.
+ept-proyecto-3-04	Entrega un plan de producción de los señaladores	Organiza corte, rotulado y control por rondas, indica el atraso probable y explica cómo reasignas roles para reducirlo.
+ept-proyecto-3-05	Entrega una hoja de ventas, costos e inventario	Calcula ingresos, gastos y saldo, registra los tres organizadores restantes y justifica qué harás con ellos.
+ept-proyecto-4-01	Entrega un cronograma de mantenimiento antes y después del ensayo	Distribuye las tres tareas entre equipos y compara tiempo total y demoras para justificar la reorganización.
+ept-proyecto-4-02	Entrega una ficha de evaluación de los dos secadores	Compara humedad restante y costo con el mismo intervalo, y defiende qué prototipo conviene para los carteles.
+ept-proyecto-4-03	Entrega una hoja de control por lote y un croquis de la unión	Calcula el porcentaje de fallas, localiza dónde ocurren y propone un cambio y un ensayo para comprobarlo.
+ept-proyecto-4-04	Entrega un reporte de validación del intercambio	Registra solicitudes y coincidencias, explica la dificultad de horario y define qué medirías tras difundirlo mejor.
+ept-proyecto-4-05	Entrega un cuadro de costo y tiempo por lote y por unidad	Compara el proceso inicial y el ajustado y justifica cuándo pagarías más para ahorrar tiempo.
+ept-proyecto-5-01	Entrega un presupuesto mensual del huerto con dos escenarios	Calcula ingresos, gastos y reserva con y sin lluvia y propone una medida si no se cubre el mantenimiento.
+ept-proyecto-5-02	Entrega una ficha de demanda y una decisión de producción	Distingue quienes anuncian compra de quienes reservan, calcula ambas proporciones y propone una prueba de compromiso.
+ept-proyecto-5-03	Entrega un plan de contingencia del préstamo	Reparte las doce herramientas por turno, indica dónde operará el servicio durante el cierre y asigna responsables.
+ept-proyecto-5-04	Entrega un informe económico y social del proyecto	Compara unidades reutilizadas, ahorro y horas adicionales, explica a quién beneficia y justifica si continuarías.
+ept-proyecto-5-05	Presenta la decisión del emprendimiento y entrega la ficha de validación	Compara aprobaciones y facilidad de reparación, defiende el prototipo elegido y define la siguiente prueba.
+arte-aprecia-1-01	Entrega un dibujo del tejido de estudio y una ficha de observación	Señala franjas, colores y rombos. Escribe qué ves y qué podría evocar, con una pista visual.
+arte-aprecia-1-02	Entrega los dos encuadres dibujados con una comparación	Marca textura y dirección de la luz y explica qué contraste se aprecia mejor en cada encuadre.
+arte-aprecia-1-03	Ejecuta ambos patrones y entrega un esquema de cuatro pulsos por patrón	Marca las palmas y silencios y explica qué cambia cuando la pausa pasa a otro pulso.
+arte-aprecia-1-04	Entrega dos esquemas de los gestos observados	Anota dirección, amplitud y ritmo, y señala qué impresión produce cada representación.
+arte-aprecia-1-05	Entrega el dibujo del mural con un comentario	Marca el camino y las formas, y explica cómo la posición del círculo influye en el sentido que le das.
+arte-aprecia-2-01	Entrega un cuadro de lectura de ambos afiches	Identifica el símbolo de manos en cada afiche y explica qué invitación sugiere y qué detalle apoya tu lectura.
+arte-aprecia-2-02	Entrega los dibujos anotados de los dos recipientes	Rotula forma y material supuesto y explica qué uso facilita la tapa o el borde.
+arte-aprecia-2-03	Entrega un registro de las dos interpretaciones del ritmo	Distingue tempo, sensación expresada por el oyente y rasgo sonoro que respalda la interpretación.
+arte-aprecia-2-04	Entrega dos esquemas del espacio de la representación	Marca dónde se sitúan el grupo y el público, y compara cómo se percibe el mismo gesto en cada distribución.
+arte-aprecia-2-05	Entrega una ficha de los tres paisajes de estudio	Anota los colores dominantes y marca dónde miras primero en cada uno. Justifica el efecto con la relación entre colores.
+arte-aprecia-3-01	Entrega una ficha crítica de la pieza artesanal	Describe borde, trama y remate, relaciona un rasgo con su función expositiva y menciona qué se desconoce de la pieza.
+arte-aprecia-3-02	Entrega una comparación de las dos versiones de la escena	Registra la duración relativa de la pausa y explica cómo el cambio altera tu interpretación de la espera o entrada.
+arte-aprecia-3-03	Entrega un esquema de ambas secuencias y un comentario	Marca la primera y última imagen de cada historia y explica qué tema destaca su orden.
+arte-aprecia-3-04	Entrega dos esquemas de pulsos con un comentario de escucha	Señala los silencios y compara cómo cada motivo cumple su función de bienvenida o cierre.
+arte-aprecia-3-05	Entrega un comentario sobre la foto con un dibujo anotado	Identifica primer plano y fondo. Cita un elemento visual que apoye cada lectura, espera o ausencia.
+arte-aprecia-4-01	Entrega una propuesta de montaje para las dos imágenes	Indica orden, ubicación y un rótulo por imagen. Justifica qué versión de participación destaca cada encuadre.
+arte-aprecia-4-02	Entrega dos esquemas de exhibición y una comparación	Marca altura, distancia, vidrio y rótulo según el caso. Explica cómo esas decisiones orientan la lectura del público.
+arte-aprecia-4-03	Entrega una revisión curatorial de la muestra	Identifica qué voces tiene la muestra y cuáles faltan, y propone una pieza o rótulo que incorpore otra perspectiva.
+arte-aprecia-4-04	Entrega una tabla de interpretaciones del motivo cruzado	Explica qué elemento de cada soporte permite leer mapa o tejido y qué dato ayudaría a comprobar la intención.
+arte-aprecia-4-05	Entrega una comparación de públicos y barreras	Relata quién puede ver cada obra, qué dificulta el acceso y qué cambio de ubicación permitiría ampliar su alcance.
+arte-aprecia-5-01	Entrega un ensayo curatorial breve	Sostén una tesis sobre memoria, relaciona un detalle de cada obra con ella y propone una pregunta para el visitante.
+arte-aprecia-5-02	Entrega un informe de circulación de las dos muestras	Compara alcance y percepción de texturas con los datos disponibles y justifica qué formato favorece cada propósito.
+arte-aprecia-5-03	Entrega dos interpretaciones escritas de la figura	Explica qué rasgo da sustento a cada marco cultural y qué contexto falta para sostener una lectura más firme.
+arte-aprecia-5-04	Entrega un juicio crítico de la obra sonora	Vincula la intención con los comentarios y la dificultad de escucha y propone cómo comprobar una mejora.
+arte-aprecia-5-05	Defiende tu selección y entrega una ficha curatorial	Identifica la obra elegida, cita dos rasgos que comuniquen cuidado y explica qué aportaría una alternativa.
+arte-crea-1-01	Entrega el collage y una nota con tus dos pruebas de encuadre	Indica qué composición elegiste, por qué y qué reconoció una persona que miró tu trabajo.
+arte-crea-1-02	Presenta el paisaje sonoro y entrega un guion de sonidos	Marca los tres sonidos y cuándo ocurren el inicio, la pausa y el cierre.
+arte-crea-1-03	Presenta la escena de sombras y entrega el guion en tres cuadros	Dibuja salida, obstáculo y llegada, y marca dónde moviste una silueta para cambiar su sombra.
+arte-crea-1-04	Entrega las dos pruebas de textura y la composición final	Marca dónde repetiste cada textura y explica qué orden elegiste para que se distingan.
+arte-crea-1-05	Presenta la secuencia de tres gestos y entrega un dibujo de la escena	Identifica mirar, intercambiar y despedirse, y anota qué gesto pudo reconocer el público.
+arte-crea-2-01	Entrega el mosaico y un boceto de la regla de color	Marca la alternancia de dos colores y explica hacia dónde dirige la mirada el tercer color.
+arte-crea-2-02	Presenta la obra de sombras y entrega un guion breve	Identifica ambos personajes, indica sus entradas y adjunta la narración de veinte segundos.
+arte-crea-2-03	Entrega las tres postales del lugar imaginado	Identifica plano general, detalle y recorte parcial, y explica qué destaca cada encuadre.
+arte-crea-2-04	Presenta la secuencia de percusión y entrega sus ocho pulsos escritos	Distingue los dos sonidos, marca el cambio de ritmo e indica qué cambió en la segunda prueba.
+arte-crea-2-05	Entrega la maqueta y un croquis de la escena	Identifica los dos fondos, la entrada y cómo se muestra la desaparición y el regreso de la caja.
+arte-crea-3-01	Entrega el afiche y una muestra del motivo repetible	Incluye título y fecha ficticia. Registra qué texto se leyó a dos metros y qué ajustaste.
+arte-crea-3-02	Presenta la escena corporal y entrega su partitura de ocho pulsos	Ubica los cuatro gestos y ambos patrones, y relaciona las acciones con una escena de aula.
+arte-crea-3-03	Entrega tres viñetas de tu caminata imaginada	Incluye una vista general y un detalle repetido, y explica cómo el detalle une los momentos del relato.
+arte-crea-3-04	Presenta el montaje de sonidos propios y entrega su guion	Anota materia sonora, orden y pausa. Usa grabaciones propias o reproduce los sonidos en vivo sin grabar voces ajenas.
+arte-crea-3-05	Entrega los tres paneles del mural y el registro de prueba	Identifica dónde se leyó cada título a dos distancias y muestra qué panel corregiste.
+arte-crea-4-01	Presenten la microescena y entreguen dos notas de ensayo	Marquen conflicto y cooperación, comparen las dos duraciones de la pausa y justifiquen la versión elegida.
+arte-crea-4-02	Entrega tres fotografías o bocetos de los oficios recreados	Identifica el oficio y el propósito de cada encuadre, y justifica su orden sin usar imágenes de caras.
+arte-crea-4-03	Presenta la instalación y entrega un plano de recorrido	Señala entradas y las dos estaciones. Registra si un visitante entendió el orden y qué señal revisaste.
+arte-crea-4-04	Entrega el cartel final y una ficha de revisión	Identifica el horario y las decisiones de lectura visual, y documenta un cambio a partir de cada crítica.
+arte-crea-4-05	Presenten la coreografía de 30 segundos y entreguen la bitácora	Marquen pausa, desplazamiento y rol de gesto fijo, e indiquen qué contraste mejoraron al ensayar.
+arte-crea-5-01	Entrega una muestra con texto, dibujo y sonido original	Identifica las piezas como recreaciones y explica cómo se relacionan para representar la memoria ficticia.
+arte-crea-5-02	Presenta el montaje y entrega un guion visual y sonoro	Ordena las tres imágenes y los tres sonidos, marca el contraste y justifica la transición silenciosa.
+arte-crea-5-03	Entrega un paquete de difusión de la exposición	Incluye cartel legible, descripción de imágenes y equivalente escrito del audio. Registra los hallazgos de dos perfiles ficticios.
+arte-crea-5-04	Presenta la intervención de papel y entrega una ficha de evaluación	Marca ubicación autorizada y forma de retiro, formula una pregunta al público y registra qué ajustarías.
+arte-crea-5-05	Entrega un portafolio con dos versiones seleccionadas y una descartada	Ordena las versiones y explica qué cambio muestra evolución y por qué descartaste la tercera.
+dpcc-identidad-1-01	Entrega el mapa de fortalezas de Luz	Nombra dos fortalezas, cita una acción que muestre cada una y señala un apoyo para compartir su trabajo.
+dpcc-identidad-1-02	Representa dos respuestas de Mario y entrega una nota	Escribe cómo rechazar la burla y a quién podría acudir el personaje si continúa la presión.
+dpcc-identidad-1-03	Entrega un termómetro emocional de la escena	Marca la reacción de Ana antes, durante y después, y anota qué señal permite reconocer el cambio.
+dpcc-identidad-1-04	Entrega un acuerdo escrito para la exposición común	Propón reglas para escuchar, preguntar y respetar ambas costumbres, y explica cómo se aplican en el caso.
+dpcc-identidad-1-05	Entrega una historieta breve sobre la nota privada	Muestra la petición, cómo el personaje expresa su límite y una respuesta que lo respete.
+dpcc-identidad-2-01	Entrega dos entradas de diario de la protagonista	Distingue alternativas y reacciones antes de decidir, y explica después qué compromiso respetó y qué consecuencia hubo.
+dpcc-identidad-2-02	Entrega dos respuestas al diálogo estereotipado	Cita la afirmación sobre el oficio y formúlale dos respuestas que cuestionen la idea sin atacar a la persona.
+dpcc-identidad-2-03	Entrega una tarjeta de autorregulación para el personaje	Identifica una señal de frustración, indica cuándo pausar, qué apoyo pedir y cómo volver al juego.
+dpcc-identidad-2-04	Entrega un mapa de apoyos para el personaje nuevo	Distingue personas cercanas y apoyos del colegio, e indica qué pregunta harías para llegar a la biblioteca.
+dpcc-identidad-2-05	Entrega un análisis escrito del préstamo	Cita la respuesta «ahora no», explica el efecto de insistir y redacta una forma de reconocer el límite.
+dpcc-identidad-3-01	Entrega una comparación escrita de las opciones del equipo	Explica efectos de ocultar y reconocer el error, y defiende una salida que atienda lealtad y honestidad.
+dpcc-identidad-3-02	Entrega una ficha crítica y un cartel reformulado	Identifica quién lidera y quién apoya en cada cartel y modifica un mensaje para cambiar el reparto estereotipado.
+dpcc-identidad-3-03	Entrega un árbol de decisiones de la presión de pares	Incluye aceptar, rechazar o pedir apoyo y señala una consecuencia inmediata y otra posterior por alternativa.
+dpcc-identidad-3-04	Entrega un cuadro de contraste de ambos mensajes	Explica cómo cada frase afecta pertenencia y discrepancia, y formula una regla de respeto para el grupo.
+dpcc-identidad-3-05	Entrega un guion de autorregulación para los dos equipos	Ordena señal de tensión, pausa, reformulación y retorno al diálogo. Escribe una frase útil para detener la escalada.
+dpcc-identidad-4-01	Entrega un juicio ético escrito sobre la nota privada	Compara divulgar y verificar por otra vía, explica los riesgos y justifica una opción con un principio de privacidad.
+dpcc-identidad-4-02	Entrega un análisis del trato y una respuesta concreta	Señala qué oportunidad se negó, distingue hechos de supuestos y propone cómo evaluar el rol con el mismo criterio para todos.
+dpcc-identidad-4-03	Entrega un protocolo de pausa para el caso ficticio	Define señales observables, qué hacer durante la pausa, cómo solicitar apoyo y cómo reincorporarse.
+dpcc-identidad-4-04	Entrega una auditoría de la campaña y una versión corregida	Señala dos imágenes o frases que limitan quién puede liderar y muestra cómo cambiaste ambas.
+dpcc-identidad-4-05	Entrega una comparación de las decisiones de los dos personajes	Relaciona valores con decisiones y contexto y explica qué cambiaría si ambos tuvieran otra posibilidad de participar.
+dpcc-identidad-5-01	Entrega un dictamen sobre el rumor ficticio	Compara reenviar y verificar, explica riesgos para quienes aparecen en el relato y propone un curso de acción justificable.
+dpcc-identidad-5-02	Entrega una defensa argumentada de la decisión del personaje	Vincula pertenencia y autonomía, responde una objeción del grupo y propone una forma respetuosa de sostener el límite.
+dpcc-identidad-5-03	Entrega un plan escrito ante la presión para publicar la foto	Redacta qué dirías, identifica dos vías de apoyo y prevé qué acción tomarías si la presión continúa.
+dpcc-identidad-5-04	Entrega una comparación razonada de las dos perspectivas	Formula los criterios de veracidad y confidencialidad, argumenta una decisión y responde a una objeción.
+dpcc-identidad-5-05	Entrega una evaluación de autocuidado y una propuesta de ajuste	Identifica el desequilibrio del horario del personaje, compara dos opciones e indica qué apoyo facilitaría la elegida.
+dpcc-convive-1-01	Entrega un cuadro de turnos para las dos cajas	Distribuye los cuatro equipos, explica cuándo se permite una excepción y quién comprueba la devolución.
+dpcc-convive-1-02	Entrega una tabla de rotación y un registro breve	Muestra cuándo juega cada persona y registra cuántos turnos espera para saber si el reparto mejoró.
+dpcc-convive-1-03	Representen la mediación y entreguen el acuerdo	Anoten la necesidad y propuesta de cada grupo y quién usará la mesa en cada turno.
+dpcc-convive-1-04	Entrega el croquis de necesidades del aula	Señala zonas de lectura, circulación y préstamo, y explica cuál atenderías primero y por qué.
+dpcc-convive-1-05	Entrega un acta breve de la votación	Escribe reglas, alternativas, resultado y una razón de la elección que considere costo o participación.
+dpcc-convive-2-01	Realicen la asamblea y entreguen una minuta	Registren las dificultades de paso y devolución y un acuerdo con responsable y momento de revisión.
+dpcc-convive-2-02	Entrega un acuerdo escrito de uso del espacio	Reparte los minutos, explica quién usa el pizarrón y prevé qué hacer si un equipo se demora.
+dpcc-convive-2-03	Entrega la regla revisada con una justificación	Identifica a quién deja fuera la regla inicial y explica cómo tu versión amplía las intervenciones.
+dpcc-convive-2-04	Entrega un cuadro de argumentos y una decisión	Compara qué público favorece cada propuesta y justifica la elección o combinación con una razón debatida.
+dpcc-convive-2-05	Entrega un plan rotativo de cuidado del patio	Detalla tareas, responsable por turno y un indicador observable para revisar después de cada evento.
+dpcc-convive-3-01	Participa en la deliberación y entrega su acta breve	Registra cómo se repartirían las doce copias, compara las propuestas y anota el criterio del acuerdo.
+dpcc-convive-3-02	Representen la mediación y entreguen un acta	Identifiquen roles y necesidades de silencio y techo, y escriban cuándo y dónde ensayará cada grupo.
+dpcc-convive-3-03	Entrega una propuesta presupuestaria y su justificación	Calcula el costo de las mejoras elegidas dentro de S/ 100, nombra a quién benefician y explica qué queda pendiente.
+dpcc-convive-3-04	Entrega un protocolo y un registro de propuestas simulado	Indica cómo entra cada propuesta oral o escrita, quién la revisa y cómo se comunica la decisión.
+dpcc-convive-3-05	Entrega una matriz de barreras y una propuesta de prueba	Distingue las barreras del aviso y el horario, y define cómo medir si una mejora amplía la participación.
+dpcc-convive-4-01	Entrega un reglamento de consulta corregido	Indica cómo informar, recibir respuestas de otros turnos, evitar duplicaciones y verificar quién pudo participar.
+dpcc-convive-4-02	Entrega un mapa del patio con un acuerdo de mediación	Marca zonas y horarios para juego, descanso y circulación y explica cómo se atenderá un conflicto de uso.
+dpcc-convive-4-03	Representen la audiencia y entreguen un acta de decisión	Anoten argumentos de seguridad y lectura, condiciones de la norma y un criterio para revisarla.
+dpcc-convive-4-04	Entrega una revisión del acta y una medida inclusiva	Identifica quién no pudo asistir, propone una vía de consulta y muestra cómo quedaría registrada su participación.
+dpcc-convive-4-05	Entrega una ficha de seguimiento de la ayuda	Distingue entregado y pendiente, incorpora fecha y responsable, y define cómo registrar la acción posterior.
+dpcc-convive-5-01	Conduzcan la audiencia y entreguen un informe breve	Contrasten las tres promesas con las evidencias, identifiquen la pendiente y acuerden quién informa su avance y cuándo.
+dpcc-convive-5-02	Entrega una auditoría del presupuesto participativo	Comprueba qué combinaciones respetan S/ 120, contrasta beneficios y explica cómo hacer transparente la elección.
+dpcc-convive-5-03	Entrega un acuerdo con una salvaguarda y una regla de revisión	Protege el único horario de la minoría, explica cómo se distribuye el resto y define cuándo revisar el acuerdo.
+dpcc-convive-5-04	Entrega un aviso público de resultados y la pauta de devolución	Separa participación escrita y oral, expone lo que se puede concluir e indica cómo recibir observaciones.
+dpcc-convive-5-05	Entrega un informe de seguimiento con una recomendación	Relaciona la cifra de participación con las dos barreras, propón un ajuste y define un indicador para la próxima revisión.
+religion-identidad-1-01	Entrega una ficha del relato de acogida	Identifica la necesidad de la persona, cita qué hizo la compañera y explica cómo respetó su decisión.
+religion-identidad-1-02	Entrega un cuadro sobre la luz y el canto	Describe lo observable, anota un sentido posible para cada símbolo y explica qué preguntarías para confirmarlo.
+religion-identidad-1-03	Entrega un mapa del cuidado en la parábola	Ordena acercamiento, atención y seguimiento, y escribe qué necesidad atiende cada acción.
+religion-identidad-1-04	Entrega una tarjeta con preguntas para ambas familias	Pregunta qué significa el silencio y qué significa el canto, usando frases abiertas que eviten generalizar.
+religion-identidad-1-05	Entrega las viñetas numeradas con un comentario	Indica qué respuesta respeta más al personaje y explica cómo reconocer que puede intervenir en la decisión.
+religion-identidad-2-01	Entrega un cuadro de los dos relatos de hospitalidad	Identifica qué opción recibe cada visitante y explica cuál bienvenida respeta mejor su libertad.
+religion-identidad-2-02	Entrega una respuesta razonada al dilema del personaje	Distingue acompañar de participar en la burla y formula qué dirías o harías para respetar ambas convicciones.
+religion-identidad-2-03	Entrega dos dibujos de la vela de papel con una nota	Identifica el montaje de compromiso y el de señalización, y explica por qué el mismo símbolo adquiere sentidos distintos.
+religion-identidad-2-04	Representen el diálogo y entreguen un guion breve	Distingan las dos interpretaciones del canto y formulen una pregunta y una reformulación para aclarar cada perspectiva.
+religion-identidad-2-05	Entrega una comparación entre el texto escolar y la enseñanza de cuidado	Identifica quién pide ayuda, qué respuesta respeta su decisión y una forma concreta de aplicarla al caso.
+religion-identidad-3-01	Entrega un comentario de lectura de la parábola	Distingue lo acordado y la reacción de los trabajadores. Explica dos interpretaciones de justicia con una referencia al relato.
+religion-identidad-3-02	Entrega un análisis escrito de la regla comunitaria	Identifica quién queda sin voz, explica el efecto sobre dignidad y participación y propone una regla más justa.
+religion-identidad-3-03	Entrega un cuadro de las dos formas de ayuda	Anota qué hace cada personaje, a qué necesidad responde y qué consecuencia puede tener para quien recibe el apoyo.
+religion-identidad-3-04	Entrega un diálogo escrito de respuesta al prejuicio	Identifica la generalización y plantea preguntas que abran espacio para distintas experiencias sin atacar a quien habló.
+religion-identidad-3-05	Entrega una ficha de los símbolos de la celebración modelada	Describe camino, estandarte y acogida. Relaciona dos de ellos con las lecturas de memoria y encuentro.
+religion-identidad-4-01	Entrega un comentario crítico de ambos discursos	Resume sus nociones de libertad, aplícalas al mismo caso y justifica cómo se deben considerar sus efectos en otras personas.
+religion-identidad-4-02	Representen un diálogo y entreguen su guion	Formulen una pregunta para cada postura, recojan el acuerdo sobre el cuidado y expliquen cómo mantendrán el diálogo ante la diferencia.
+religion-identidad-4-03	Entrega una tabla comparativa de las dos fuentes	Vincula la invitación a la hospitalidad con el caso del aula y propone una bienvenida que dé opciones.
+religion-identidad-4-04	Entrega un argumento escrito sobre la reunión	Identifica el rol asignado sin elección, explica una consecuencia y propone una forma de participar con libertad.
+religion-identidad-4-05	Entrega una ficha de interpretación del testimonio ficticio	Distingue convicción, gesto, efecto y límite. Cita el detalle que prueba que el apoyo continuó pese al desacuerdo.
+religion-identidad-5-01	Participa en el foro y entrega una síntesis de tu posición	Distingue las dos propuestas, justifica una que proteja la libertad de conciencia y responde una objeción con respeto.
+religion-identidad-5-02	Entrega un ensayo breve sobre el caso de exclusión	Compara dos respuestas, valora sus efectos en turnos y dignidad, y defiende la que consideras más responsable.
+religion-identidad-5-03	Entrega una comparación escrita de las nociones de justicia	Aplica ambas al acceso desigual, explica qué barrera resuelve cada una y justifica una medida para el caso.
+religion-identidad-5-04	Entrega una guía para el diálogo entre los dos colectivos	Define preguntas abiertas, turnos, acuerdo de cuidado y un mecanismo para revisar lo acordado sin registrar datos personales.
+religion-identidad-5-05	Entrega una propuesta curatorial y fichas de testimonios	Identifica el gesto solidario de cada pieza elegida y explica qué voz o dimensión quedaría ausente en tu selección.
+religion-encuentro-1-01	Entrega una cadena de tres acciones de ayuda	Ordena acercamiento, cuidado y seguimiento. Escribe quién haría cada acción en el caso del folleto.
+religion-encuentro-1-02	Entrega una ficha de las dos acciones del personaje	Identifica el préstamo y el seguimiento, y explica cómo ayuda cada acción a la compañera.
+religion-encuentro-1-03	Entrega un plan de acogida para los tres visitantes	Registra cuándo llega cada uno, quién lo orienta y cómo sabrá dónde participar.
+religion-encuentro-1-04	Entrega una reflexión breve y una acción de cuidado	Relaciona una idea del relato con cómo ordenarías los materiales y explica a quién beneficia.
+religion-encuentro-1-05	Entrega una tarjeta de compromiso de colaboración	Anota qué harás, en cuáles dos días podrás hacerlo y cómo se comprobará que cumpliste.
+religion-encuentro-2-01	Entrega la bitácora ordenada con una evaluación	Distingue la guía, la espera y la nueva explicación por día, y explica dónde se muestra continuidad.
+religion-encuentro-2-02	Entrega un guion de acompañamiento	Incluye una pregunta inicial, una orientación práctica y una señal para saber cuándo la persona ya puede actuar sola.
+religion-encuentro-2-03	Entrega un esquema de celebración y servicio	Vincula lo agradecido con una tarea de cuidado, añade un responsable y señala cuándo se comprobará.
+religion-encuentro-2-04	Entrega un mapa de necesidades y acciones de cuidado	Identifica a quién afectan las guías y horarios. Propón una acción verificable para cada necesidad.
+religion-encuentro-2-05	Entrega un acuerdo de colaboración para ambos grupos	Indica qué se comparte, quién lo usa en cada turno y quién revisa su devolución o cuidado.
+religion-encuentro-3-01	Entrega una ficha de proyecto para la campaña de lectura	Define qué tarea de servicio realizarás, a quién beneficia, cómo se reparte y qué registro indica que se cumplió.
+religion-encuentro-3-02	Entrega un cuadro de lo que el líder dice y hace	Relaciona la cooperación prometida con dos decisiones del caso y propone una rotación que haga verificable la mejora.
+religion-encuentro-3-03	Entrega un calendario de voluntariado ajustado a ocho turnos	Indica las prioridades, asigna responsabilidades realistas y explica cómo atenderás o reprogramarás los turnos pendientes.
+religion-encuentro-3-04	Narra la reconciliación y entrega una nota sobre sus condiciones	Identifica el desacuerdo, la escucha y el gesto reparador, y explica qué permitió llegar al acuerdo.
+religion-encuentro-3-05	Entrega una ficha de evaluación de los tres compromisos	Marca qué se cumplió y qué falta, e indica quién recogerá la retroalimentación y cuándo.
+religion-encuentro-4-01	Entrega un informe breve de la jornada solidaria	Calcula la proporción atendida, distingue atención de utilidad y propone una evidencia para medir el beneficio.
+religion-encuentro-4-02	Entrega el plan de cuidado y su ficha de seguimiento	Asigna necesidad y tarea a cada equipo. Incluye un campo de cumplimiento y una pregunta sobre utilidad percibida.
+religion-encuentro-4-03	Entrega una comparación escrita de las respuestas bajo presión	Valora rapidez, seguridad y necesidad de escuchar, y justifica un orden de atención que considere los tres criterios.
+religion-encuentro-4-04	Entrega un guion de mediación con un compromiso final	Describe cómo escuchar a ambos grupos, cuidar el recurso y acordar responsables y seguimiento.
+religion-encuentro-4-05	Entrega una reflexión argumentada sobre la voluntaria	Explica qué falló en el ensayo, qué cambió al pedir apoyo y por qué esa revisión muestra perseverancia.
+religion-encuentro-5-01	Entrega un informe del servicio y una propuesta de continuidad	Distingue solicitudes, atenciones y seguimientos. Identifica qué efecto aún no se conoce y define cómo comprobarlo.
+religion-encuentro-5-02	Entrega un dictamen de justicia sobre el orden de atención	Compara familiaridad y urgencia, formula un criterio público de prioridad y explica cómo aplicarlo a quienes esperan.
+religion-encuentro-5-03	Entrega un plan de continuidad de la red de apoyo	Indica quién asume funciones, cómo se transfiere la información necesaria y qué indicador permitirá revisar el relevo.
+religion-encuentro-5-04	Defiende tu propuesta en el foro y entrega la réplica escrita	Responde la objeción de tiempo y alcance con datos o supuestos explícitos y reformula una medida si es necesario.
+religion-encuentro-5-05	Entrega un portafolio con cuatro entradas del caso ficticio	Relaciona promesa, acción, resultado parcial y revisión con un valor y una decisión futura.

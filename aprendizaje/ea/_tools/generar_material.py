@@ -2,19 +2,21 @@
 """Genera las fichas estudiante y guías docentes (DOCX y PDF) del catálogo EA.
 
 Uso:
-    python aprendizaje/ea/_tools/generar_material.py
+    python aprendizaje/ea/_tools/generar_material.py --todos
 
 Los contenidos viven en CONTENIDO. Cada actividad produce cuatro archivos en
 aprendizaje/ea/materiales/<id>/: estudiante.docx, estudiante.pdf,
 docente.docx y docente.pdf.
 """
+import argparse
 import json
+import re
 import sys
 from pathlib import Path
 from xml.sax.saxutils import escape
 
 from docx import Document
-from docx.shared import Pt, Inches, RGBColor
+from docx.shared import Pt, Inches, RGBColor, Cm
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
@@ -22,7 +24,9 @@ from reportlab.lib.pagesizes import A4
 from reportlab.lib.units import cm
 from reportlab.lib import colors
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, Image
+from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, Image, PageBreak
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
@@ -30,11 +34,13 @@ MAT = ROOT / "aprendizaje" / "ea" / "materiales"
 LOGO = ROOT / "img" / "logo.png"
 CATALOGO = HERE / "catalogo.json"
 NUEVAS_FICHAS = HERE / "nuevas_fichas.json"
+FICHAS_MANUALES = HERE / "fichas_manuales.json"
+CASOS = HERE / "casos_contextualizados.json"
 YEAR = 2027
 MINUTES = 45
 
 from plantillas import CONTENIDO as CONTENIDO_NUEVO  # noqa: E402
-from plantillas_auto import construir_auto  # noqa: E402
+from desarrollo import ampliar, construir_casos, desarrollar_caso  # noqa: E402
 
 CONTENIDO = [
     {
@@ -286,10 +292,12 @@ def _catalog_meta():
                         "area": area["nombre"],
                         "competence": comp["nombre"],
                         "paginas": comp.get("paginas", ""),
+                        "desempeno": gdata["desempeno"],
                         "grade": grade,
                         "title": title,
                         "ciclo": "VI" if grade in ("1", "2") else "VII",
                         "state": ficha.get("state", "prevista"),
+                        "externos": ficha.get("externos"),
                     }
     return meta
 
@@ -333,6 +341,11 @@ def _ficha(c):
     }
 
 
+def _minutos(c):
+    blocks = [re.search(r"(\d+)\s+min", title) for title, _ in c['teacher']['secuencia']]
+    return sum(int(block[1]) for block in blocks if block) or MINUTES
+
+
 def _shade(cell, hexcolor):
     tcPr = cell._tc.get_or_add_tcPr()
     shd = OxmlElement("w:shd")
@@ -353,6 +366,7 @@ def _para(doc, text="", size=10, bold=False):
 def _table(doc, headers, rows, first_col_bold=False, font=9):
     t = doc.add_table(rows=1, cols=len(headers))
     t.style = "Table Grid"
+    t.rows[0]._tr.get_or_add_trPr().append(OxmlElement("w:tblHeader"))
     for i, h in enumerate(headers):
         c = t.rows[0].cells[i]
         c.text = ""
@@ -361,7 +375,9 @@ def _table(doc, headers, rows, first_col_bold=False, font=9):
         r.font.size = Pt(font)
         _shade(c, "EAF4F7")
     for row in rows:
-        cells = t.add_row().cells
+        table_row = t.add_row()
+        table_row._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
+        cells = table_row.cells
         for i, val in enumerate(row):
             cells[i].text = ""
             r = cells[i].paragraphs[0].add_run(str(val))
@@ -373,13 +389,29 @@ def _table(doc, headers, rows, first_col_bold=False, font=9):
 
 def _base_doc():
     doc = Document()
+    section = doc.sections[0]
+    section.page_width, section.page_height = Cm(21), Cm(29.7)
+    section.left_margin = section.right_margin = Cm(2)
+    section.top_margin, section.bottom_margin = Cm(1.8), Cm(2)
     st = doc.styles["Normal"]
     st.font.name = "Calibri"
     st.font.size = Pt(10.5)
+    st.paragraph_format.space_after = Pt(4)
+    st.paragraph_format.line_spacing = 1.05
+    title = doc.styles["Title"]
+    title.font.size = Pt(22)
+    heading = doc.styles["Heading 1"]
+    heading.font.size = Pt(14)
+    heading.font.color.rgb = RGBColor(0x0f, 0x69, 0x7f)
+    heading.paragraph_format.space_before = Pt(9)
+    heading.paragraph_format.space_after = Pt(3)
     return doc
 
 
 def _header_block(doc, c, role):
+    doc.core_properties.title = c["title"]
+    doc.core_properties.author = "I.E. José Carlos Mariátegui"
+    doc.core_properties.subject = c["competence"]
     if LOGO.exists():
         p = doc.add_paragraph()
         p.add_run().add_picture(str(LOGO), width=Inches(0.45))
@@ -399,76 +431,87 @@ def _footer(doc, c):
         r.font.color.rgb = RGBColor(0x58, 0x71, 0x7B)
 
 
-def build_student_docx(c):
+def _student_blocks(c):
+    data = c['student']
+    yield 'El reto', data['reto'], data.get('table')
+    yield 'Un ejemplo para empezar', data['orientacion'], None
+    yield 'Qué vas a hacer', [f'{i}. {step}' for i, step in enumerate(data['steps'], 1)], None
+    yield 'Tu entrega', data['entrega'], None
+    yield 'Práctica adicional', data['transferencia'], None
+    yield 'Antes de entregar', data['autoverificacion'], None
+
+
+def _teacher_blocks(c):
+    data = c['teacher']
+    yield 'Propósito y evidencia', [data['proposito'], data['evidencia']], None
+    yield 'Situación para trabajar', c['student']['reto'], None
+    yield 'Modelado antes de la tarea', data['orientacion'], None
+    yield 'Secuencia de trabajo', [f'{title.rstrip(".")}. {step}' for title, step in data['secuencia']], None
+    yield 'Respuestas de referencia', data['respuestas'], None
+    yield 'Rúbrica de la actividad', [], {'headers': RUBRICA, 'rows': data['criterios']}
+    yield 'Retroalimentación y apoyos', data['retroalimentacion'], None
+
+
+RUBRICA = ['Criterio', 'C · En inicio', 'B · En proceso', 'A · Logro esperado', 'AD · Destacado']
+
+
+def _write_docx(c, root, aud, label, blocks):
     doc = _base_doc()
-    _header_block(doc, c, f"Estudiantes · Ficha de trabajo · {MINUTES} minutos")
-    doc.add_heading("El reto", level=1)
-    for para in c["student"]["reto"]:
-        doc.add_paragraph(para)
-    table = c["student"].get("table")
-    if table:
-        _table(doc, table["headers"], table["rows"], font=9)
-    doc.add_heading("Qué vas a hacer", level=1)
-    for i, step in enumerate(c["student"]["steps"], 1):
-        doc.add_paragraph(f"{i}. {step}")
-    doc.add_heading("Tu entrega", level=1)
-    for para in c["student"]["entrega"]:
-        doc.add_paragraph(para)
+    _header_block(doc, c, f'{label} · {_minutos(c)} minutos')
+    for head, texts, table in blocks:
+        heading = doc.add_heading(head, level=1)
+        if head == 'Rúbrica de la actividad':
+            heading.paragraph_format.page_break_before = True
+        for value in texts:
+            doc.add_paragraph(value)
+        if table:
+            _table(doc, table['headers'], table['rows'], first_col_bold=head.startswith('Rúbrica'))
+    if aud == 'docente':
+        _para(doc, c['teacher']['referencia'], size=9)
     _footer(doc, c)
-    out = MAT / c["id"] / "estudiante.docx"
+    out = root / c['id'] / f'{aud}.docx'
     out.parent.mkdir(parents=True, exist_ok=True)
     doc.save(out)
     return out
 
 
-def build_teacher_docx(c):
-    doc = _base_doc()
-    _header_block(doc, c, f"Docentes · Guía con rúbrica · {MINUTES} minutos")
-    doc.add_heading("Propósito y evidencia", level=1)
-    doc.add_paragraph(c["teacher"]["proposito"])
-    doc.add_paragraph(c["teacher"]["evidencia"])
-    doc.add_heading("Secuencia y apoyos", level=1)
-    for title, text in c["teacher"]["secuencia"]:
-        p = doc.add_paragraph()
-        p.add_run(title).bold = True
-        doc.add_paragraph(text)
-    doc.add_heading("Respuestas de referencia", level=1)
-    for para in c["teacher"]["respuestas"]:
-        doc.add_paragraph(para)
-    doc.add_heading("Rúbrica de la actividad", level=1)
-    headers = ["Criterio", "C – En inicio", "B – En proceso", "A – Logro esperado", "AD – Destacado"]
-    _table(doc, headers, c["teacher"]["criterios"], first_col_bold=True, font=8)
-    ref = doc.add_paragraph(c["teacher"]["referencia"])
-    for r in ref.runs:
-        r.font.size = Pt(9)
-    _footer(doc, c)
-    out = MAT / c["id"] / "docente.docx"
-    out.parent.mkdir(parents=True, exist_ok=True)
-    doc.save(out)
-    return out
+def _pdf_fonts():
+    paths = (
+        ('C:/Windows/Fonts/arial.ttf', 'C:/Windows/Fonts/arialbd.ttf'),
+        ('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'),
+    )
+    for regular, bold in paths:
+        if Path(regular).is_file() and Path(bold).is_file():
+            pdfmetrics.registerFont(TTFont('EA Regular', regular))
+            pdfmetrics.registerFont(TTFont('EA Bold', bold))
+            pdfmetrics.registerFontFamily('EA Regular', normal='EA Regular', bold='EA Bold')
+            return 'EA Regular', 'EA Bold'
+    return 'Helvetica', 'Helvetica-Bold'
 
 
-def _pdf_styles():
+def _pdf_styles(regular, bold):
     ss = getSampleStyleSheet()
     return {
         "title": ParagraphStyle("t", parent=ss["Title"], fontSize=20, leading=24,
-                                textColor=colors.HexColor("#103d4d"), spaceAfter=6),
+                                fontName=bold, alignment=0, textColor=colors.HexColor("#103d4d"), spaceAfter=6),
         "meta": ParagraphStyle("m", parent=ss["Normal"], fontSize=9, leading=12,
-                               textColor=colors.HexColor("#58717b")),
+                               fontName=regular, textColor=colors.HexColor("#58717b")),
         "h1": ParagraphStyle("h", parent=ss["Heading1"], fontSize=14, leading=18,
-                             textColor=colors.HexColor("#0f697f"), spaceBefore=10, spaceAfter=4),
+                             fontName=bold, textColor=colors.HexColor("#0f697f"), spaceBefore=10, spaceAfter=4, keepWithNext=True),
         "body": ParagraphStyle("b", parent=ss["Normal"], fontSize=10, leading=14,
-                               textColor=colors.HexColor("#1f2d33")),
-        "cell": ParagraphStyle("c", parent=ss["Normal"], fontSize=8.5, leading=11),
+                               fontName=regular, spaceAfter=4, textColor=colors.HexColor("#1f2d33")),
+        "cell": ParagraphStyle("c", parent=ss["Normal"], fontSize=8.5, leading=11, fontName=regular),
         "cellh": ParagraphStyle("ch", parent=ss["Normal"], fontSize=8.5, leading=11,
-                                fontName="Helvetica-Bold"),
+                                fontName=bold),
     }
 
 
 def _pdf_common(c, role, s):
     f = []
     if LOGO.exists():
-        f.append(Image(str(LOGO), width=1.1 * cm, height=1.35 * cm))
+        logo = Image(str(LOGO), width=1.1 * cm, height=1.35 * cm, kind='proportional')
+        logo.hAlign = 'LEFT'
+        f.append(logo)
     f.append(Paragraph("<b>I.E. José Carlos Mariátegui</b>", s["meta"]))
     f.append(Paragraph("Socchabamba – Ayabaca", s["meta"]))
     f.append(Spacer(1, 4))
@@ -506,51 +549,20 @@ def _make_footer(aid):
     return _f
 
 
-def build_student_pdf(c):
-    s = _pdf_styles()
-    f = _pdf_common(c, f"Estudiantes · Ficha de trabajo · {MINUTES} minutos", s)
-    f.append(Spacer(1, 6))
-    f.append(Paragraph("El reto", s["h1"]))
-    for para in c["student"]["reto"]:
-        f.append(Paragraph(escape(para), s["body"]))
-    table = c["student"].get("table")
-    if table:
-        f.append(Spacer(1, 4))
-        f.append(_pdf_table(table["headers"], table["rows"], s))
-    f.append(Paragraph("Qué vas a hacer", s["h1"]))
-    for i, step in enumerate(c["student"]["steps"], 1):
-        f.append(Paragraph(f"{i}. {escape(step)}", s["body"]))
-    f.append(Paragraph("Tu entrega", s["h1"]))
-    for para in c["student"]["entrega"]:
-        f.append(Paragraph(escape(para), s["body"]))
-    out = MAT / c["id"] / "estudiante.pdf"
-    out.parent.mkdir(parents=True, exist_ok=True)
-    doc = SimpleDocTemplate(str(out), pagesize=A4, leftMargin=2 * cm, rightMargin=2 * cm,
-                            topMargin=1.8 * cm, bottomMargin=2 * cm,
-                            title=c["title"], author="I.E. José Carlos Mariátegui")
-    doc.build(f, onFirstPage=_make_footer(c["id"]), onLaterPages=_make_footer(c["id"]))
-    return out
-
-
-def build_teacher_pdf(c):
-    s = _pdf_styles()
-    f = _pdf_common(c, f"Docentes · Guía con rúbrica · {MINUTES} minutos", s)
-    f.append(Paragraph("Propósito y evidencia", s["h1"]))
-    f.append(Paragraph(escape(c["teacher"]["proposito"]), s["body"]))
-    f.append(Paragraph(escape(c["teacher"]["evidencia"]), s["body"]))
-    f.append(Paragraph("Secuencia y apoyos", s["h1"]))
-    for title, text in c["teacher"]["secuencia"]:
-        f.append(Paragraph(f"<b>{escape(title)}</b> {escape(text)}", s["body"]))
-    f.append(Paragraph("Respuestas de referencia", s["h1"]))
-    for para in c["teacher"]["respuestas"]:
-        f.append(Paragraph(escape(para), s["body"]))
-    f.append(Paragraph("Rúbrica de la actividad", s["h1"]))
-    headers = ["Criterio", "C – En inicio", "B – En proceso", "A – Logro esperado", "AD – Destacado"]
-    widths = [3.2 * cm, 3.4 * cm, 3.4 * cm, 3.5 * cm, 3.5 * cm]
-    f.append(_pdf_table(headers, c["teacher"]["criterios"], s, widths=widths))
-    f.append(Spacer(1, 6))
-    f.append(Paragraph(escape(c["teacher"]["referencia"]), s["meta"]))
-    out = MAT / c["id"] / "docente.pdf"
+def _write_pdf(c, root, aud, label, blocks, s):
+    f = _pdf_common(c, f'{label} · {_minutos(c)} minutos', s)
+    for head, texts, table in blocks:
+        if head == 'Rúbrica de la actividad':
+            f.append(PageBreak())
+        f.append(Paragraph(escape(head), s['h1']))
+        f.extend(Paragraph(escape(value), s['body']) for value in texts)
+        if table:
+            widths = [3.1 * cm, 3.3 * cm, 3.3 * cm, 3.3 * cm, 3.4 * cm] if head.startswith('Rúbrica') else None
+            f.append(_pdf_table(table['headers'], table['rows'], s, widths=widths))
+    if aud == 'docente':
+        f.append(Spacer(1, 6))
+        f.append(Paragraph(escape(c['teacher']['referencia']), s['meta']))
+    out = root / c['id'] / f'{aud}.pdf'
     out.parent.mkdir(parents=True, exist_ok=True)
     doc = SimpleDocTemplate(str(out), pagesize=A4, leftMargin=2 * cm, rightMargin=2 * cm,
                             topMargin=1.8 * cm, bottomMargin=2 * cm,
@@ -560,43 +572,52 @@ def build_teacher_pdf(c):
 
 
 def main(argv):
+    parser = argparse.ArgumentParser(description=__doc__)
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument('--todos', action='store_true')
+    group.add_argument('--faltantes', action='store_true')
+    parser.add_argument('--destino', type=Path, default=MAT)
+    parser.add_argument('--referencias', type=Path, default=NUEVAS_FICHAS)
+    parser.add_argument('ids', nargs='*')
+    args = parser.parse_args(argv)
     meta = _catalog_meta()
-    usar_faltantes = "--faltantes" in argv
-    argv = [a for a in argv if a != "--faltantes"]
-    if usar_faltantes:
-        entries = list(construir_auto(meta, {c["id"] for c in CONTENIDO_NUEVO}).values())
-    else:
-        entries = list(CONTENIDO_NUEVO)
-    if argv:
-        exactos = {a for a in argv if not a.endswith("*")}
-        prefijos = tuple(a[:-1] for a in argv if a.endswith("*"))
-        entries = [
-            c
-            for c in entries
-            if c["id"] in exactos or (prefijos and c["id"].startswith(prefijos))
-        ]
-    if not entries:
-        raise SystemExit("No hay actividades que coincidan con los ids indicados.")
+    manuales = json.loads(FICHAS_MANUALES.read_text(encoding='utf-8'))
+    contenidos = {c['id']: c for c in [*CONTENIDO, *CONTENIDO_NUEVO, *manuales]}
+    casos = construir_casos(CASOS)
+    selected = list(meta) if args.todos or args.faltantes or args.ids else [c['id'] for c in CONTENIDO_NUEVO]
+    if args.faltantes:
+        selected = [aid for aid in selected if meta[aid]['state'] != 'lista']
+    if args.ids:
+        exact = {a for a in args.ids if not a.endswith('*')}
+        prefixes = tuple(a[:-1] for a in args.ids if a.endswith('*'))
+        selected = [aid for aid in selected if aid in exact or aid.startswith(prefixes)]
+    if not selected:
+        raise SystemExit('No hay actividades que coincidan con los identificadores indicados.')
+    missing = [aid for aid in selected if aid not in contenidos and aid not in casos]
+    if missing:
+        raise SystemExit(f'Actividades sin contenido específico: {", ".join(missing)}')
 
     fichas = {}
-    for c in entries:
-        c = _enrich(c, meta)
-        paths = [
-            build_student_docx(c),
-            build_student_pdf(c),
-            build_teacher_docx(c),
-            build_teacher_pdf(c),
-        ]
-        for p in paths:
-            print(p.relative_to(ROOT))
-        fichas[c["id"]] = _ficha(c)
+    styles = _pdf_styles(*_pdf_fonts())
+    for aid in selected:
+        base = contenidos.get(aid) or desarrollar_caso(aid, meta[aid], casos[aid])
+        c = ampliar(_enrich(base, meta))
+        for aud, label, items in [('estudiante', 'Estudiantes · Ficha de trabajo', _student_blocks(c)),
+                                  ('docente', 'Docentes · Guía con rúbrica', _teacher_blocks(c))]:
+            blocks = tuple(items)
+            _write_docx(c, args.destino, aud, label, blocks)
+            _write_pdf(c, args.destino, aud, label, blocks, styles)
+        fichas[aid] = _ficha(c)
+        if meta[aid]['externos']:
+            fichas[aid]['externos'] = meta[aid]['externos']
 
-    NUEVAS_FICHAS.write_text(
+    args.referencias.parent.mkdir(parents=True, exist_ok=True)
+    args.referencias.write_text(
         json.dumps(fichas, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
-    print(f"Actividades generadas: {len(entries)}")
-    print(f"Fichas escritas en: {NUEVAS_FICHAS.relative_to(ROOT)}")
+    print(f'Actividades generadas: {len(selected)}')
+    print(f'Fichas escritas en: {args.referencias}')
 
 
 if __name__ == "__main__":

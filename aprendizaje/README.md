@@ -20,11 +20,22 @@ El catálogo `ea/catalogo.js` contiene las diez áreas y 26 competencias recogid
 
 Las diez áreas están completas: las 26 competencias suman 650 actividades con materiales, con cinco propuestas por grado. Cada actividad tiene su ficha estudiantil y su guía docente en Word y PDF.
 
+Las fichas incluyen un caso, una lectura, datos o una consigna de trabajo contextualizada, con un ejemplo guiado, pasos, práctica adicional y preguntas para revisar la entrega. Las guías incluyen una secuencia de clase, respuestas o ejemplos de referencia, una rúbrica de cuatro niveles y orientaciones para retroalimentar.
+
 - **Prevista.** Propuesta temática con referencia curricular por grado. Queda por desarrollar la ficha y la guía.
 - **En borrador.** Tiene tarea, evidencia y apoyos definidos. Quedan por completar y revisar los documentos.
 - **Lista.** Tiene una ficha estudiantil y una guía docente con rúbrica, cada una en Word editable y PDF. Los cuatro archivos corresponden a una sola actividad.
 
 Las propuestas se editan en `areas[].competencias[].grados`. En `fichas`, la clave es el identificador de la actividad. Una ficha terminada registra los cuatro archivos (`estudiante.docx`, `estudiante.pdf`, `docente.docx`, `docente.pdf`) en `ea/materiales/<identificador>/` y declara sus rutas en `archivos`. Comprueba el contenido y abre los cuatro archivos desde el servidor local antes de asignar el estado `lista`.
+
+Los casos y las fichas de partida se editan en `ea/_tools/casos_contextualizados.json`, `ea/_tools/fichas_manuales.json`, `ea/_tools/plantillas.py` y `ea/_tools/generar_material.py`. Las orientaciones por competencia y grado están en `ea/_tools/desarrollo.py`. Con Python (`python-docx` y `reportlab`) y Node.js instalados, puedes regenerar y comprobar la colección desde la raíz del repositorio.
+
+```sh
+python aprendizaje/ea/_tools/generar_material.py --todos
+node aprendizaje/ea/_tools/registrar.mjs
+node aprendizaje/ea/_tools/exportar_catalogo.mjs
+node aprendizaje/ea/_tools/verificar.mjs --require-all
+```
 
 Para un video o enlace complementario, `externos` admite `titulo`, `autor`, `tipo`, `anioOriginal`, `url`, `destinatario` (`estudiante` o `docente`) y `verificadoEl` en formato `AAAA-MM-DD`. Abre primero el recurso original y verifica que se pueda consultar. La ficha muestra su procedencia junto con el área, grado, competencia y demás datos de la actividad. Las actividades listas de esta revisión se resuelven con sus propios materiales.
 

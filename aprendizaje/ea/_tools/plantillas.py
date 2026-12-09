@@ -398,7 +398,7 @@ CONTENIDO = [
         "apoyo": "Tabla de los primeros pasos y una marca para dividir entre 2 antes de generalizar.",
         "student": {
             "reto": [
-                "En un experimento simulado, una cantidad inicial de 64 se reduce a la mitad en cada paso: 64, 32, 16, 8, 4, ...",
+                "En un experimento simulado, una cantidad inicial de 64 está en el paso 1. En cada paso posterior se reduce a la mitad.",
             ],
             "table": {
                 "headers": ["Paso (n)", "1", "2", "3", "4", "5"],
