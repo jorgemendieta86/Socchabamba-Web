@@ -10,13 +10,16 @@ docente.docx y docente.pdf.
 """
 import argparse
 import json
+import os
 import re
 import sys
+import time
 from pathlib import Path
 from xml.sax.saxutils import escape
 
 from docx import Document
 from docx.shared import Pt, Inches, RGBColor, Cm
+from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
@@ -36,6 +39,8 @@ CATALOGO = HERE / "catalogo.json"
 NUEVAS_FICHAS = HERE / "nuevas_fichas.json"
 FICHAS_MANUALES = HERE / "fichas_manuales.json"
 CASOS = HERE / "casos_contextualizados.json"
+RECURSOS = HERE / "recursos.json"
+EA_ROOT = ROOT / "aprendizaje" / "ea"
 YEAR = 2027
 MINUTES = 45
 
@@ -338,6 +343,8 @@ def _ficha(c):
                 "pdf": f"{base}/docente.pdf",
             },
         },
+        "imagen": c.get("imagen"),
+        "externos": c.get("externos"),
     }
 
 
@@ -455,9 +462,72 @@ def _teacher_blocks(c):
 RUBRICA = ['Criterio', 'C · En inicio', 'B · En proceso', 'A · Logro esperado', 'AD · Destacado']
 
 
+def _docx_hyperlink(paragraph, text, url):
+    part = paragraph.part
+    r_id = part.relate_to(
+        url,
+        "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+        is_external=True,
+    )
+    hyperlink = OxmlElement("w:hyperlink")
+    hyperlink.set(qn("r:id"), r_id)
+    run = OxmlElement("w:r")
+    r_pr = OxmlElement("w:rPr")
+    color = OxmlElement("w:color")
+    color.set(qn("w:val"), "0F697F")
+    r_pr.append(color)
+    underline = OxmlElement("w:u")
+    underline.set(qn("w:val"), "single")
+    r_pr.append(underline)
+    size = OxmlElement("w:sz")
+    size.set(qn("w:val"), "18")
+    r_pr.append(size)
+    run.append(r_pr)
+    text_node = OxmlElement("w:t")
+    text_node.text = text
+    run.append(text_node)
+    hyperlink.append(run)
+    paragraph._p.append(hyperlink)
+
+
+def _docx_image(doc, c):
+    image = c.get("imagen") or {}
+    path = EA_ROOT / image.get("png", "")
+    if not path.is_file():
+        return
+    paragraph = doc.add_paragraph()
+    paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    shape = paragraph.add_run().add_picture(str(path), width=Cm(15.6))
+    shape._inline.docPr.set("descr", image.get("alt", c["title"]))
+    shape._inline.docPr.set("title", c["title"])
+
+
+def _add_docx_links(doc, c):
+    links = c.get("externos") or []
+    if not links:
+        return
+    doc.add_heading("Enlaces de interés", level=1)
+    for link in links:
+        paragraph = doc.add_paragraph()
+        _docx_hyperlink(paragraph, link["titulo"], link["url"])
+        detail = paragraph.add_run(
+            f' · {link["tipo"]} · {link["autor"]} ({link["anioOriginal"]})'
+        )
+        detail.font.size = Pt(9)
+        url_paragraph = doc.add_paragraph()
+        prefix = url_paragraph.add_run("Enlace: ")
+        prefix.font.size = Pt(8)
+        _docx_hyperlink(url_paragraph, link["url"], link["url"])
+    fechas = sorted({link.get("verificadoEl", "") for link in links if link.get("verificadoEl")})
+    if fechas:
+        fecha = fechas[-1].split("-")
+        _para(doc, f"Enlaces revisados el {fecha[2]}/{fecha[1]}/{fecha[0]}.", size=8)
+
+
 def _write_docx(c, root, aud, label, blocks):
     doc = _base_doc()
     _header_block(doc, c, f'{label} · {_minutos(c)} minutos')
+    _docx_image(doc, c)
     for head, texts, table in blocks:
         heading = doc.add_heading(head, level=1)
         if head == 'Rúbrica de la actividad':
@@ -468,6 +538,7 @@ def _write_docx(c, root, aud, label, blocks):
             _table(doc, table['headers'], table['rows'], first_col_bold=head.startswith('Rúbrica'))
     if aud == 'docente':
         _para(doc, c['teacher']['referencia'], size=9)
+    _add_docx_links(doc, c)
     _footer(doc, c)
     out = root / c['id'] / f'{aud}.docx'
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -549,8 +620,49 @@ def _make_footer(aid):
     return _f
 
 
-def _write_pdf(c, root, aud, label, blocks, s):
+def _pdf_image(f, c):
+    image = c.get("imagen") or {}
+    path = EA_ROOT / image.get("png", "")
+    if not path.is_file():
+        return
+    width = 17 * cm
+    height = width * 9 / 16
+    f.append(Spacer(1, 4))
+    f.append(Image(str(path), width=width, height=height))
+    f.append(Spacer(1, 8))
+
+
+def _add_pdf_links(f, c, s):
+    links = c.get("externos") or []
+    if not links:
+        return
+    f.append(Spacer(1, 6))
+    f.append(Paragraph("Enlaces de interés", s["h1"]))
+    for link in links:
+        url = escape(link["url"])
+        href = escape(link["url"], {'"': '&quot;'})
+        title = escape(link["titulo"])
+        detail = escape(f'{link["tipo"]} · {link["autor"]} ({link["anioOriginal"]})')
+        f.append(Paragraph(
+            f'<link href="{href}" color="#0f697f"><u>{title}</u></link> · {detail}',
+            s["body"],
+        ))
+        f.append(Paragraph(
+            f'<link href="{href}" color="#58717b"><font size="8">{url}</font></link>',
+            s["meta"],
+        ))
+    fechas = sorted({link.get("verificadoEl", "") for link in links if link.get("verificadoEl")})
+    if fechas:
+        fecha = fechas[-1].split("-")
+        f.append(Paragraph(
+            escape(f"Enlaces revisados el {fecha[2]}/{fecha[1]}/{fecha[0]}."),
+            s["meta"],
+        ))
+
+
+def _pdf_flowables(c, aud, label, blocks, s):
     f = _pdf_common(c, f'{label} · {_minutos(c)} minutos', s)
+    _pdf_image(f, c)
     for head, texts, table in blocks:
         if head == 'Rúbrica de la actividad':
             f.append(PageBreak())
@@ -562,13 +674,32 @@ def _write_pdf(c, root, aud, label, blocks, s):
     if aud == 'docente':
         f.append(Spacer(1, 6))
         f.append(Paragraph(escape(c['teacher']['referencia']), s['meta']))
+    _add_pdf_links(f, c, s)
+    return f
+
+
+def _write_pdf(c, root, aud, label, blocks, s):
     out = root / c['id'] / f'{aud}.pdf'
     out.parent.mkdir(parents=True, exist_ok=True)
-    doc = SimpleDocTemplate(str(out), pagesize=A4, leftMargin=2 * cm, rightMargin=2 * cm,
-                            topMargin=1.8 * cm, bottomMargin=2 * cm,
-                            title=c["title"], author="I.E. José Carlos Mariátegui")
-    doc.build(f, onFirstPage=_make_footer(c["id"]), onLaterPages=_make_footer(c["id"]))
-    return out
+    tmp = out.with_name(f'.{out.stem}.{os.getpid()}.tmp.pdf')
+    last_error = None
+    for attempt in range(8):
+        try:
+            doc = SimpleDocTemplate(str(tmp), pagesize=A4, leftMargin=2 * cm, rightMargin=2 * cm,
+                                    topMargin=1.8 * cm, bottomMargin=2 * cm,
+                                    title=c["title"], author="I.E. José Carlos Mariátegui")
+            doc.build(_pdf_flowables(c, aud, label, blocks, s),
+                      onFirstPage=_make_footer(c["id"]), onLaterPages=_make_footer(c["id"]))
+            os.replace(tmp, out)
+            return out
+        except OSError as exc:
+            last_error = exc
+            try:
+                tmp.unlink(missing_ok=True)
+            except OSError:
+                pass
+            time.sleep(0.4 * (attempt + 1))
+    raise last_error
 
 
 def main(argv):
@@ -581,6 +712,9 @@ def main(argv):
     parser.add_argument('ids', nargs='*')
     args = parser.parse_args(argv)
     meta = _catalog_meta()
+    if not RECURSOS.is_file():
+        raise SystemExit('Falta recursos.json. Ejecuta primero generar_recursos.py y generar_imagenes.py.')
+    recursos = json.loads(RECURSOS.read_text(encoding='utf-8'))
     manuales = json.loads(FICHAS_MANUALES.read_text(encoding='utf-8'))
     contenidos = {c['id']: c for c in [*CONTENIDO, *CONTENIDO_NUEVO, *manuales]}
     casos = construir_casos(CASOS)
@@ -600,16 +734,19 @@ def main(argv):
     fichas = {}
     styles = _pdf_styles(*_pdf_fonts())
     for aid in selected:
+        rec = recursos.get(aid)
+        if not rec:
+            raise SystemExit(f'Actividad sin recursos definidos en recursos.json: {aid}')
         base = contenidos.get(aid) or desarrollar_caso(aid, meta[aid], casos[aid])
         c = ampliar(_enrich(base, meta))
+        c['imagen'] = rec['imagen']
+        c['externos'] = rec['externos']
         for aud, label, items in [('estudiante', 'Estudiantes · Ficha de trabajo', _student_blocks(c)),
                                   ('docente', 'Docentes · Guía con rúbrica', _teacher_blocks(c))]:
             blocks = tuple(items)
             _write_docx(c, args.destino, aud, label, blocks)
             _write_pdf(c, args.destino, aud, label, blocks, styles)
         fichas[aid] = _ficha(c)
-        if meta[aid]['externos']:
-            fichas[aid]['externos'] = meta[aid]['externos']
 
     args.referencias.parent.mkdir(parents=True, exist_ok=True)
     args.referencias.write_text(

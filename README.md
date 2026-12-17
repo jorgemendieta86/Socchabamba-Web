@@ -63,7 +63,7 @@ La carpeta [`revista/`](revista/) contiene la primera edición de la Revista Mar
 
 - HTML5 para la estructura y el contenido.
 - CSS3 para el diseño adaptable y la identidad visual.
-- JavaScript para la navegación, el carrusel, las galerías y las interacciones.
+- JavaScript para la navegación, las galerías y las interacciones.
 - Imágenes en formatos JPG, WEBP, PNG y SVG para las galerías y los recursos educativos.
 
 El sitio principal no requiere un proceso de compilación ni dependencias externas para ejecutarse.

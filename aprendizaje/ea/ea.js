@@ -8,6 +8,7 @@ const results = document.querySelector('#ea-resultados');
 const labels = { prevista: 'Prevista', borrador: 'En borrador', lista: 'Lista' };
 const formats = { docx: 'Word editable', pdf: 'PDF' };
 const audiences = { estudiante: 'Estudiantes', docente: 'Docentes · guía con rúbrica' };
+const recipients = { ...audiences, ambos: 'Estudiantes y docentes' };
 
 function element(tag, content, className) {
     const node = document.createElement(tag);
@@ -81,22 +82,42 @@ function addDownloads(card, activity) {
 }
 
 function addExternalResources(card, activity, area, competence) {
-    for (const resource of activity.externos ?? []) {
-        if (!resource.titulo || !resource.autor || !resource.tipo || !resource.anioOriginal ||
-            !/^\d{4}-\d{2}-\d{2}$/.test(resource.verificadoEl) ||
-            !Object.hasOwn(audiences, resource.destinatario) || !/^https:\/\//i.test(resource.url)) continue;
-
+    const valid = (activity.externos ?? []).filter(resource =>
+        resource.titulo && resource.autor && resource.tipo && resource.anioOriginal &&
+        /^\d{4}-\d{2}-\d{2}$/.test(resource.verificadoEl) &&
+        Object.hasOwn(recipients, resource.destinatario) && /^https:\/\//i.test(resource.url)
+    );
+    if (!valid.length) return;
+    card.append(element('h4', 'Enlaces de interés', 'ea-links-title'));
+    for (const resource of valid) {
         const link = element('a', resource.titulo);
         link.href = resource.url;
+        link.target = '_blank';
+        link.rel = 'noopener';
         const row = element('p');
         row.append(link, ` · ${resource.tipo} · ${resource.autor} · ${resource.anioOriginal}`);
         card.append(row, element('p',
             `I.E. José Carlos Mariátegui · ${area.nombre} · ${activity.grade}.º de secundaria · ` +
-            `${competence.nombre} · ${audiences[resource.destinatario]} · Actividad 2027 · ` +
+            `${competence.nombre} · ${recipients[resource.destinatario]} · Actividad 2027 · ` +
             `Enlace verificado el ${resource.verificadoEl.split('-').reverse().join('/')}`,
             'ea-note'
         ));
     }
+}
+
+function addActivityImage(card, activity) {
+    const image = activity.imagen;
+    if (!image?.svg) return;
+    const figure = element('figure', '', 'ea-activity-figure');
+    const img = document.createElement('img');
+    img.src = image.svg;
+    img.alt = image.alt || `Ilustración de la actividad ${activity.title}`;
+    img.width = 1200;
+    img.height = 675;
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    figure.append(img);
+    card.append(figure);
 }
 
 function renderActivity(activity, area, competence) {
@@ -106,6 +127,7 @@ function renderActivity(activity, area, competence) {
     heading.append(element('h3', activity.title),
         element('span', labels[activity.state], `ea-status ea-status-${activity.state}`));
     card.append(heading);
+    addActivityImage(card, activity);
     if (activity.tarea) card.append(element('p', activity.tarea));
     if (activity.evidencia) card.append(element('p', `Evidencia · ${activity.evidencia}`, 'ea-note'));
     if (activity.apoyo) card.append(element('p', `Apoyo · ${activity.apoyo}`, 'ea-note'));

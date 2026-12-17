@@ -51,6 +51,17 @@
 .ea-activity-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem .8rem; }
 .ea-activity h3 { margin: 0; font-size: 1.2rem; line-height: 1.3; }
 .ea-activity p { margin: .5rem 0 0; }
+.ea-activity-figure { margin: .9rem 0 0; }
+.ea-activity-figure img {
+    display: block;
+    width: 100%;
+    max-width: 760px;
+    height: auto;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--mist);
+}
+.ea-links-title { margin: 1rem 0 0; font-size: 1rem; }
 .ea-status {
     padding: .15rem .65rem;
     border-radius: 999px;

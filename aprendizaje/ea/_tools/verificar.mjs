@@ -30,6 +30,25 @@ function estadoReal(id) {
     return faltan.length ? "borrador" : "lista";
 }
 
+function revisarRecursos(id) {
+    const ficha = cat.fichas[id] || {};
+    const imagen = ficha.imagen || {};
+    const enlaces = Array.isArray(ficha.externos) ? ficha.externos : [];
+    const errores = [];
+    if (!imagen.svg || !existsSync(resolve(eaDir, imagen.svg))) errores.push(`sin SVG de imagen: ${id}`);
+    if (!imagen.png || !existsSync(resolve(eaDir, imagen.png))) errores.push(`sin PNG de imagen: ${id}`);
+    if (!imagen.alt || imagen.alt.trim().length < 12) errores.push(`sin texto alternativo: ${id}`);
+    if (enlaces.length < 2) errores.push(`menos de 2 enlaces: ${id}`);
+    for (const [i, enlace] of enlaces.entries()) {
+        const ok = enlace.titulo && enlace.autor && enlace.tipo && enlace.anioOriginal &&
+            /^\d{4}-\d{2}-\d{2}$/.test(enlace.verificadoEl || "") &&
+            ["estudiante", "docente", "ambos"].includes(enlace.destinatario) &&
+            /^https:\/\//i.test(enlace.url || "");
+        if (!ok) errores.push(`enlace ${i + 1} incompleto: ${id}`);
+    }
+    return errores;
+}
+
 const totales = { lista: 0, borrador: 0, prevista: 0 };
 const porArea = {};
 const problemas = [];
@@ -54,6 +73,7 @@ for (const area of cat.areas) {
                 if (estado === "borrador" && cat.fichas[id]?.state === "lista") {
                     problemas.push(`Ficha lista con archivos faltantes: ${id}`);
                 }
+                problemas.push(...revisarRecursos(id));
             }
         }
         porComp[`${area.id}/${comp.id}`] = compTot;

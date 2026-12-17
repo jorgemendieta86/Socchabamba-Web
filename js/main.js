@@ -1,15 +1,6 @@
 /* ============================================
-   CARRUSEL HERO
+   IMÁGENES
    ============================================ */
-const carouselSlides = document.querySelectorAll('.carousel-slide');
-const carouselDots = document.querySelectorAll('.carousel-indicators .dot');
-const prevBtn = document.querySelector('.carousel-btn.prev');
-const nextBtn = document.querySelector('.carousel-btn.next');
-let currentSlide = 0;
-let carouselInterval;
-let carouselTouchStart = 0;
-const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-
 function prepareImages() {
     document.querySelectorAll('img').forEach(image => {
         if (!image.hasAttribute('width') || !image.hasAttribute('height')) {
@@ -19,76 +10,11 @@ function prepareImages() {
             image.height = isLogo ? 298 : 1500;
         }
         if (!image.hasAttribute('decoding')) image.decoding = 'async';
-        if (!image.closest('.hero-carousel') && !image.hasAttribute('loading')) image.loading = 'lazy';
+        if (!image.closest('.hero') && !image.hasAttribute('loading')) image.loading = 'lazy';
     });
 }
 
 prepareImages();
-
-function showSlide(index) {
-    carouselSlides.forEach(slide => slide.classList.remove('active'));
-    carouselDots.forEach(dot => dot.classList.remove('active'));
-
-    currentSlide = (index + carouselSlides.length) % carouselSlides.length;
-    loadSlideImage(currentSlide);
-    loadSlideImage(currentSlide + 1);
-    carouselSlides[currentSlide].classList.add('active');
-    carouselDots[currentSlide].classList.add('active');
-    heroCarousel?.classList.toggle('is-escudo', carouselSlides[currentSlide].classList.contains('carousel-slide--escudo'));
-}
-
-function loadSlideImage(index) {
-    const slide = carouselSlides[(index + carouselSlides.length) % carouselSlides.length];
-    const image = slide?.querySelector('img[data-src]');
-    if (!image) return;
-
-    image.src = image.dataset.src;
-    image.removeAttribute('data-src');
-    image.decoding = 'async';
-}
-
-function nextSlide() {
-    showSlide(currentSlide + 1);
-}
-
-function prevSlide() {
-    showSlide(currentSlide - 1);
-}
-
-function startCarousel() {
-    if (prefersReducedMotion.matches || carouselInterval) return;
-    carouselInterval = setInterval(nextSlide, 5000);
-}
-
-function stopCarousel() {
-    clearInterval(carouselInterval);
-    carouselInterval = null;
-}
-
-if (prevBtn && nextBtn) {
-    prevBtn.addEventListener('click', () => {
-        stopCarousel();
-        prevSlide();
-        startCarousel();
-    });
-
-    nextBtn.addEventListener('click', () => {
-        stopCarousel();
-        nextSlide();
-        startCarousel();
-    });
-}
-
-carouselDots.forEach((dot, index) => {
-    dot.addEventListener('click', () => {
-        stopCarousel();
-        showSlide(index);
-        startCarousel();
-    });
-});
-
-loadSlideImage(currentSlide);
-startCarousel();
 
 const mapFrame = document.querySelector('.mapa-wrapper iframe[data-src]');
 if (mapFrame) {
@@ -103,23 +29,6 @@ if (mapFrame) {
     }, { rootMargin: '300px' });
     mapObserver.observe(mapFrame);
 }
-
-const heroCarousel = document.querySelector('.hero-carousel');
-heroCarousel?.addEventListener('mouseenter', stopCarousel);
-heroCarousel?.addEventListener('mouseleave', startCarousel);
-heroCarousel?.addEventListener('touchstart', event => {
-    carouselTouchStart = event.changedTouches[0].screenX;
-    stopCarousel();
-}, { passive: true });
-heroCarousel?.addEventListener('touchend', event => {
-    const distance = event.changedTouches[0].screenX - carouselTouchStart;
-    if (Math.abs(distance) > 45) distance < 0 ? nextSlide() : prevSlide();
-    startCarousel();
-}, { passive: true });
-document.addEventListener('visibilitychange', () => {
-    if (document.hidden) stopCarousel();
-    else startCarousel();
-});
 
 /* ============================================
    MENÚ HAMBURGUESA
@@ -159,7 +68,7 @@ const header = document.querySelector('.header');
 /* ============================================
    NAVEGACIÓN ACTIVA SEGÚN SCROLL
    ============================================ */
-const sections = document.querySelectorAll('.section, .hero-carousel');
+const sections = document.querySelectorAll('.section, .hero');
 const navItems = document.querySelectorAll('.nav-menu a:not(.btn-contacto)');
 
 document.querySelectorAll('.activity-card').forEach(card => {
